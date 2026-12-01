@@ -7,6 +7,11 @@
       "sha256": "c542d7fc496efd3448311025edff557f9a0be7fdb06a01e5709207cf1c69a089"
     },
     {
+      "path": ".github/workflows/software-checks.yml",
+      "bytes": 995,
+      "sha256": "63ac0d99ec5be5a710f93d19230aad2abe7c2659ac51ab3c96b4ef02a651b339"
+    },
+    {
       "path": ".gitignore",
       "bytes": 608,
       "sha256": "bbde94ef29efb113969062fcff12b3f5f0e060fbde36cfd4baa3f182fb1d7cf8"
