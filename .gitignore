@@ -1,16 +1,44 @@
-.venv/
+# Local configuration, credentials and service state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+**/tls/
+**/runtime/
+# Models, datasets, caches, training outputs and local recordings
+/models/
+/data/
+/runs/
+/outputs/
+**/artifacts/
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.tar
+*.zip
+*.log
+# Keep the deliberately small runnable example.
+*.mp4
+!examples/**/*.mp4
+# Python / editor / build state
+.venv*/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-outputs/
-data/
-models/
-third_party/
+node_modules/
+*.egg-info/
+/build/
+/dist/
+.DS_Store
+# Unreal generated files
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+
+# Local scratch directories
 .tmp/
 tmp/
-
-# Large assets are distributed in the release archive / model bundle.
-assets/*.pt
-assets/*.pth
-assets/seg_b2_final/*.safetensors
-*.safetensors

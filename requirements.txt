@@ -1,0 +1,15 @@
+# Install the CUDA-enabled PyTorch wheel matching your driver first.
+torch>=2.11,<3
+fastapi==0.143.2
+uvicorn==0.54.0
+websockets==17.2
+python-multipart==0.0.32
+python-dotenv==1.2.4
+httpx>=0.28,<1
+pydantic>=2.10,<3
+pillow>=12
+numpy>=2
+safetensors>=0.8
+einops>=0.8
+moderngl>=5.12
+glcontext>=3

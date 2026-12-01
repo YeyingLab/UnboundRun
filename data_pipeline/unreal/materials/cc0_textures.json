@@ -1,0 +1,890 @@
+{
+ "source": "ambientCG.com",
+ "license": "CC0 1.0 (public domain)",
+ "assets": {
+  "Bricks105": {
+   "category": "Bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 14948113,
+   "url": "https://ambientcg.com/view?id=Bricks105"
+  },
+  "Bricks104": {
+   "category": "Bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 13008436,
+   "url": "https://ambientcg.com/view?id=Bricks104"
+  },
+  "Bricks097": {
+   "category": "Bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 15930202,
+   "url": "https://ambientcg.com/view?id=Bricks097"
+  },
+  "Bricks102": {
+   "category": "Bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 14646532,
+   "url": "https://ambientcg.com/view?id=Bricks102"
+  },
+  "Bricks075A": {
+   "category": "Bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 17045875,
+   "url": "https://ambientcg.com/view?id=Bricks075A"
+  },
+  "Bricks101": {
+   "category": "Bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 26589822,
+   "url": "https://ambientcg.com/view?id=Bricks101"
+  },
+  "Bricks085": {
+   "category": "Bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 14737060,
+   "url": "https://ambientcg.com/view?id=Bricks085"
+  },
+  "Plaster001": {
+   "category": "Plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 26140483,
+   "url": "https://ambientcg.com/view?id=Plaster001"
+  },
+  "Plaster007": {
+   "category": "Plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 27851755,
+   "url": "https://ambientcg.com/view?id=Plaster007"
+  },
+  "Plaster002": {
+   "category": "Plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 25963880,
+   "url": "https://ambientcg.com/view?id=Plaster002"
+  },
+  "Concrete034": {
+   "category": "Concrete",
+   "role": "wall",
+   "tile_cm": 280,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 10598720,
+   "url": "https://ambientcg.com/view?id=Concrete034"
+  },
+  "Concrete048": {
+   "category": "Concrete",
+   "role": "wall",
+   "tile_cm": 280,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 28990525,
+   "url": "https://ambientcg.com/view?id=Concrete048"
+  },
+  "Concrete047A": {
+   "category": "Concrete",
+   "role": "wall",
+   "tile_cm": 280,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 32918448,
+   "url": "https://ambientcg.com/view?id=Concrete047A"
+  },
+  "Concrete046": {
+   "category": "Concrete",
+   "role": "wall",
+   "tile_cm": 280,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 23194538,
+   "url": "https://ambientcg.com/view?id=Concrete046"
+  },
+  "Concrete042A": {
+   "category": "Concrete",
+   "role": "wall",
+   "tile_cm": 280,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 26559147,
+   "url": "https://ambientcg.com/view?id=Concrete042A"
+  },
+  "Tiles141": {
+   "category": "Tiles",
+   "role": "roof",
+   "tile_cm": 140,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 16859961,
+   "url": "https://ambientcg.com/view?id=Tiles141"
+  },
+  "Tiles139": {
+   "category": "Tiles",
+   "role": "roof",
+   "tile_cm": 140,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 16290912,
+   "url": "https://ambientcg.com/view?id=Tiles139"
+  },
+  "Tiles143": {
+   "category": "Tiles",
+   "role": "roof",
+   "tile_cm": 140,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 16966960,
+   "url": "https://ambientcg.com/view?id=Tiles143"
+  },
+  "Planks037A": {
+   "category": "Planks",
+   "role": "wood",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 20645427,
+   "url": "https://ambientcg.com/view?id=Planks037A"
+  },
+  "Planks023A": {
+   "category": "Planks",
+   "role": "wood",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 23874646,
+   "url": "https://ambientcg.com/view?id=Planks023A"
+  },
+  "Planks039": {
+   "category": "Planks",
+   "role": "wood",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 12150408,
+   "url": "https://ambientcg.com/view?id=Planks039"
+  },
+  "Wood096": {
+   "category": "Wood",
+   "role": "wood",
+   "tile_cm": 160,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 19620619,
+   "url": "https://ambientcg.com/view?id=Wood096"
+  },
+  "Wood095": {
+   "category": "Wood",
+   "role": "wood",
+   "tile_cm": 160,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 12931993,
+   "url": "https://ambientcg.com/view?id=Wood095"
+  },
+  "Metal063": {
+   "category": "Metal",
+   "role": "metal",
+   "tile_cm": 140,
+   "maps": [
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 18357564,
+   "url": "https://ambientcg.com/view?id=Metal063"
+  },
+  "Metal049A": {
+   "category": "Metal",
+   "role": "metal",
+   "tile_cm": 140,
+   "maps": [
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 7188932,
+   "url": "https://ambientcg.com/view?id=Metal049A"
+  },
+  "Rust009": {
+   "category": "Rust",
+   "role": "metal",
+   "tile_cm": 160,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 27817665,
+   "url": "https://ambientcg.com/view?id=Rust009"
+  },
+  "Asphalt033": {
+   "category": "Asphalt",
+   "role": "roof",
+   "tile_cm": 320,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 35886238,
+   "url": "https://ambientcg.com/view?id=Asphalt033"
+  },
+  "Asphalt031": {
+   "category": "Asphalt",
+   "role": "roof",
+   "tile_cm": 320,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 30862125,
+   "url": "https://ambientcg.com/view?id=Asphalt031"
+  },
+  "Asphalt025C": {
+   "category": "Asphalt",
+   "role": "roof",
+   "tile_cm": 320,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 32229495,
+   "url": "https://ambientcg.com/view?id=Asphalt025C"
+  },
+  "Gravel043": {
+   "category": "Gravel",
+   "role": "roof",
+   "tile_cm": 240,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 35913142,
+   "url": "https://ambientcg.com/view?id=Gravel043"
+  },
+  "Gravel023": {
+   "category": "Gravel",
+   "role": "roof",
+   "tile_cm": 240,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 31379349,
+   "url": "https://ambientcg.com/view?id=Gravel023"
+  },
+  "Marble012": {
+   "category": "Marble",
+   "role": "trim",
+   "tile_cm": 200,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 14792073,
+   "url": "https://ambientcg.com/view?id=Marble012"
+  },
+  "Rock064": {
+   "category": "Rock",
+   "role": "wall",
+   "tile_cm": 300,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 28438777,
+   "url": "https://ambientcg.com/view?id=Rock064"
+  },
+  "Rock063": {
+   "category": "Rock",
+   "role": "wall",
+   "tile_cm": 300,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 14917993,
+   "url": "https://ambientcg.com/view?id=Rock063"
+  },
+  "PaintedBricks004": {
+   "category": "painted bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 22018257,
+   "url": "https://ambientcg.com/view?id=PaintedBricks004"
+  },
+  "PaintedBricks001": {
+   "category": "painted bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 16752627,
+   "url": "https://ambientcg.com/view?id=PaintedBricks001"
+  },
+  "PaintedBricks003": {
+   "category": "painted bricks",
+   "role": "wall",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 21926597,
+   "url": "https://ambientcg.com/view?id=PaintedBricks003"
+  },
+  "PaintedPlaster017": {
+   "category": "painted plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 14871615,
+   "url": "https://ambientcg.com/view?id=PaintedPlaster017"
+  },
+  "PaintedPlaster016": {
+   "category": "painted plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 32008569,
+   "url": "https://ambientcg.com/view?id=PaintedPlaster016"
+  },
+  "PaintedPlaster015": {
+   "category": "painted plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 28574905,
+   "url": "https://ambientcg.com/view?id=PaintedPlaster015"
+  },
+  "PaintedPlaster010": {
+   "category": "painted plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 32572274,
+   "url": "https://ambientcg.com/view?id=PaintedPlaster010"
+  },
+  "PaintedPlaster006": {
+   "category": "painted plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 29633094,
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006"
+  },
+  "PaintedPlaster014": {
+   "category": "painted plaster",
+   "role": "wall",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 30821899,
+   "url": "https://ambientcg.com/view?id=PaintedPlaster014"
+  },
+  "RoofingTiles013A": {
+   "category": "roofing tiles",
+   "role": "roof_tiles",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 11892832,
+   "url": "https://ambientcg.com/view?id=RoofingTiles013A"
+  },
+  "RoofingTiles014A": {
+   "category": "roofing tiles",
+   "role": "roof_tiles",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 14443586,
+   "url": "https://ambientcg.com/view?id=RoofingTiles014A"
+  },
+  "RoofingTiles012A": {
+   "category": "roofing tiles",
+   "role": "roof_tiles",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 13552792,
+   "url": "https://ambientcg.com/view?id=RoofingTiles012A"
+  },
+  "RoofingTiles006": {
+   "category": "roofing tiles",
+   "role": "roof_tiles",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 24318595,
+   "url": "https://ambientcg.com/view?id=RoofingTiles006"
+  },
+  "RoofingTiles014B": {
+   "category": "roofing tiles",
+   "role": "roof_tiles",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 20506478,
+   "url": "https://ambientcg.com/view?id=RoofingTiles014B"
+  },
+  "RoofingTiles012B": {
+   "category": "roofing tiles",
+   "role": "roof_tiles",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 21046421,
+   "url": "https://ambientcg.com/view?id=RoofingTiles012B"
+  },
+  "RoofingTiles011A": {
+   "category": "roofing tiles",
+   "role": "roof_tiles",
+   "tile_cm": 220,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 12969851,
+   "url": "https://ambientcg.com/view?id=RoofingTiles011A"
+  },
+  "PaintedWood008C": {
+   "category": "painted wood",
+   "role": "wood",
+   "tile_cm": 200,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 28033619,
+   "url": "https://ambientcg.com/view?id=PaintedWood008C"
+  },
+  "PaintedWood009C": {
+   "category": "painted wood",
+   "role": "wood",
+   "tile_cm": 200,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 28005679,
+   "url": "https://ambientcg.com/view?id=PaintedWood009C"
+  },
+  "PaintedWood007C": {
+   "category": "painted wood",
+   "role": "wood",
+   "tile_cm": 200,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 27889931,
+   "url": "https://ambientcg.com/view?id=PaintedWood007C"
+  },
+  "MetalPlates006": {
+   "category": "metal plates",
+   "role": "metal",
+   "tile_cm": 180,
+   "maps": [
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 13089825,
+   "url": "https://ambientcg.com/view?id=MetalPlates006"
+  },
+  "MetalPlates013": {
+   "category": "metal plates",
+   "role": "metal",
+   "tile_cm": 180,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 23076294,
+   "url": "https://ambientcg.com/view?id=MetalPlates013"
+  },
+  "MetalPlates008": {
+   "category": "metal plates",
+   "role": "metal",
+   "tile_cm": 180,
+   "maps": [
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 10070918,
+   "url": "https://ambientcg.com/view?id=MetalPlates008"
+  },
+  "MetalPlates004": {
+   "category": "metal plates",
+   "role": "metal",
+   "tile_cm": 180,
+   "maps": [
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 7973436,
+   "url": "https://ambientcg.com/view?id=MetalPlates004"
+  },
+  "CorrugatedSteel009": {
+   "category": "corrugated steel",
+   "role": "metal",
+   "tile_cm": 160,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 10436918,
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel009"
+  },
+  "CorrugatedSteel007A": {
+   "category": "corrugated steel",
+   "role": "metal",
+   "tile_cm": 160,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 17091389,
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel007A"
+  },
+  "CorrugatedSteel005": {
+   "category": "corrugated steel",
+   "role": "metal",
+   "tile_cm": 160,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 19494451,
+   "url": "https://ambientcg.com/view?id=CorrugatedSteel005"
+  },
+  "PaintedMetal004": {
+   "category": "painted metal",
+   "role": "metal",
+   "tile_cm": 160,
+   "maps": [
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 25745782,
+   "url": "https://ambientcg.com/view?id=PaintedMetal004"
+  },
+  "PaintedMetal006": {
+   "category": "painted metal",
+   "role": "metal",
+   "tile_cm": 160,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 35149748,
+   "url": "https://ambientcg.com/view?id=PaintedMetal006"
+  },
+  "PaintedMetal016": {
+   "category": "painted metal",
+   "role": "metal",
+   "tile_cm": 160,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 36313127,
+   "url": "https://ambientcg.com/view?id=PaintedMetal016"
+  },
+  "PaintedMetal013": {
+   "category": "painted metal",
+   "role": "metal",
+   "tile_cm": 160,
+   "maps": [
+    "ao",
+    "color",
+    "metal",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 37130951,
+   "url": "https://ambientcg.com/view?id=PaintedMetal013"
+  },
+  "PavingStones151": {
+   "category": "paving stones",
+   "role": "ground",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 28847309,
+   "url": "https://ambientcg.com/view?id=PavingStones151"
+  },
+  "PavingStones150": {
+   "category": "paving stones",
+   "role": "ground",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 16082871,
+   "url": "https://ambientcg.com/view?id=PavingStones150"
+  },
+  "PavingStones138": {
+   "category": "paving stones",
+   "role": "ground",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 15252287,
+   "url": "https://ambientcg.com/view?id=PavingStones138"
+  },
+  "PavingStones128": {
+   "category": "paving stones",
+   "role": "ground",
+   "tile_cm": 260,
+   "maps": [
+    "ao",
+    "color",
+    "normal",
+    "roughness"
+   ],
+   "zip_bytes": 31876928,
+   "url": "https://ambientcg.com/view?id=PavingStones128"
+  }
+ }
+}

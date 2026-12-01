@@ -1,0 +1,20 @@
+{
+  "frames": 81,
+  "fps": 16,
+  "size": [
+    832,
+    480
+  ],
+  "geometry_size": [
+    416,
+    240
+  ],
+  "simulation_hz": 48,
+  "depth": "positive camera-forward centimeters",
+  "normals": "world-space unit vectors",
+  "camera": "x,y,z,pitch,yaw,roll,horizontal_fov_deg after canvas crop",
+  "seed": 1102,
+  "style": "mediterranean",
+  "start_step": 114,
+  "style_reference": "provided RGB image"
+}

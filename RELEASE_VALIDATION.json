@@ -1,0 +1,268 @@
+{
+  "recorded_at": "2026-11-15T08:15:35.015126+00:00",
+  "scope": "Source packaging and software validation; no paper benchmark or performance claim.",
+  "environment": {
+    "torch": "2.11.0+cu128",
+    "fastapi": "0.143.2",
+    "numpy": "2.4.6",
+    "Pillow": "12.3.0",
+    "safetensors": "0.8.0",
+    "moderngl": "5.13.0",
+    "accelerate": "1.14.0"
+  },
+  "checks": {
+    "core_and_integration_unittest": {
+      "total": 24,
+      "passed": 24,
+      "skipped": 0,
+      "failed": 0
+    },
+    "course_and_memory_unittest": {
+      "total": 24,
+      "passed": 18,
+      "skipped": 6,
+      "failed": 0
+    },
+    "frontend_node_tests": {
+      "passed": 6,
+      "failed": 0
+    },
+    "syntax_and_links": {
+      "python_ast_files": 103,
+      "javascript_syntax_files": 9,
+      "markdown_local_links": true,
+      "json_parse": true,
+      "shell_syntax": true
+    },
+    "cli_help": [
+      {
+        "entry": "scripts/infer.py",
+        "ok": true
+      },
+      {
+        "entry": "scripts/serve.py",
+        "ok": true
+      },
+      {
+        "entry": "scripts/generate_whitebox.py",
+        "ok": true
+      },
+      {
+        "entry": "scripts/download_weights.py",
+        "ok": true
+      },
+      {
+        "entry": "scripts/download_data.py",
+        "ok": true
+      },
+      {
+        "entry": "scripts/check_install.py",
+        "ok": true
+      },
+      {
+        "entry": "scripts/prepare_demo_text.py",
+        "ok": true
+      },
+      {
+        "entry": "scripts/parkour_pipeline.py",
+        "ok": true
+      },
+      {
+        "entry": "prepare_parkour.py",
+        "ok": true
+      },
+      {
+        "entry": "precompute_wan_parkour.py",
+        "ok": true
+      },
+      {
+        "entry": "verify_parkour_cache.py",
+        "ok": true
+      },
+      {
+        "entry": "train_stage0_parkour.py",
+        "ok": true
+      },
+      {
+        "entry": "train_stage1_parkour.py",
+        "ok": true
+      },
+      {
+        "entry": "train_stage2_parkour.py",
+        "ok": true
+      },
+      {
+        "entry": "train_stage3_parkour.py",
+        "ok": true
+      },
+      {
+        "entry": "data_pipeline/generate_episode.py",
+        "ok": true
+      },
+      {
+        "entry": "data_pipeline/render_whitebox.py",
+        "ok": true
+      },
+      {
+        "entry": "data_pipeline/check_pairs.py",
+        "ok": true
+      },
+      {
+        "entry": "data_pipeline/pack_run.py",
+        "ok": true
+      }
+    ],
+    "example_input_validation": {
+      "input_frames": 81,
+      "blocks": 20,
+      "size": [
+        832,
+        480
+      ],
+      "fps": "16",
+      "memory": "reference",
+      "geometry": true
+    },
+    "whitebox_service_smoke": {
+      "http_static": true,
+      "course_generation": true,
+      "whitebox_frame": true,
+      "websocket_four_frames": true,
+      "software_egl": true,
+      "cuda_devices_used": 0
+    },
+    "standalone_imports": {
+      "modules": [
+        "freerun.memory",
+        "freerun.geometry",
+        "parkour_demo.backend.engine",
+        "parkour_demo.backend.server",
+        "parkour_demo.backend.whitebox",
+        "parkour_demo.backend.course_plan",
+        "pk.episode",
+        "pk.rig",
+        "gamemaster.models.gamemaster_dit",
+        "wancond.cond",
+        "wancond.parkour_data",
+        "stage2_cd.cd_gm",
+        "stage3_dmd.dmd_gm"
+      ],
+      "research_checkout_imports": false
+    },
+    "wheel": {
+      "build": true,
+      "required_assets": [
+        "pk/skeleton_mannequin.json",
+        "parkour_demo/frontend/index.html",
+        "parkour_demo/frontend/app_gpu.js",
+        "web_demo/frontend/vendor/three.module.js",
+        "freerun/memory.py"
+      ],
+      "legacy_data_excluded": true
+    },
+    "stage3_checkpoint_header": {
+      "tensor_keys_and_shapes_match": 827,
+      "model_instantiated_on": "meta",
+      "weight_tensors_loaded": false
+    },
+    "gitignore": {
+      "required_examples_and_configuration_included": [
+        ".env.example",
+        "configs/single_gpu.env.example",
+        "configs/three_gpu.env.example",
+        "examples/rooftop/whitebox.mp4",
+        "examples/rooftop/geometry.npz",
+        ".github/workflows/software-checks.yml"
+      ],
+      "local_artifacts_excluded": true
+    }
+  },
+  "not_run": [
+    "Full trained-model CUDA inference and browser session for this extracted release",
+    "CUDA-only optimized memory kernel checks (six tests skipped with CUDA hidden)",
+    "Full-scale multi-GPU training and capture-data collection",
+    "Unreal plugin compilation, material script execution and Windows capture launcher",
+    "Remote model/data download and new GitHub Actions execution"
+  ],
+  "release_notes": [
+    "Apache-2.0 selected by the owner; owner authorized procedural generator and capture source publication.",
+    "The original research checkout and live deployment services were not modified.",
+    "Historical storage grows; the fixed active context does not bound the complete bank.",
+    "The source excludes paper benchmarks, baseline comparison runners, ablations, checkpoints and production configuration."
+  ],
+  "deployment_fix_validation": {
+    "recorded_at": "2026-11-16T04:03:38.992699+00:00",
+    "scope": "Deployment correctness and packaging only; CUDA hidden throughout, no trained-model FPS measurement.",
+    "changes": [
+      "Thread-local CUDA Graph error checking for independent inference workers.",
+      "Fixed fast/cached GPU raw-KV slots with lossless CPU archival and restore; global history IDs unchanged.",
+      "Owned EGL process with timeout, software fallback, reused compiled courses and shutdown cleanup.",
+      "Per-block pipeline memory metrics and actual renderer backend diagnostics."
+    ],
+    "checks": {
+      "core_and_integration_unittest": {
+        "total": 35,
+        "passed": 35,
+        "skipped": 0,
+        "failed": 0
+      },
+      "course_and_memory_unittest": {
+        "total": 25,
+        "passed": 18,
+        "skipped": 7,
+        "failed": 0
+      },
+      "frontend_node_tests": {
+        "passed": 6,
+        "failed": 0
+      },
+      "syntax_and_links": {
+        "python_ast_files": 107,
+        "javascript_syntax_files": 11,
+        "markdown_local_links": true,
+        "json_parse": true,
+        "shell_syntax": true
+      },
+      "example_input_validation": {
+        "input_frames": 81,
+        "blocks": 20,
+        "size": [
+          832,
+          480
+        ],
+        "fps": "16",
+        "memory": "reference",
+        "geometry": true
+      },
+      "whitebox_service_smoke": {
+        "http_static": true,
+        "software_frame": true,
+        "websocket_four_frames": true,
+        "renderer_process_cleanup": true,
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "cuda_devices_used": 0
+      },
+      "wheel": {
+        "build": true,
+        "isolated_build_dependencies": true,
+        "sha256": "06187313710b630bc521732a865eb95f2a722bdcc1c0e490396a2dce17aad2dd",
+        "updated_source_and_required_assets_match": [
+          "freerun/kv_cache.py",
+          "freerun/render_worker.py",
+          "freerun/memory.py",
+          "parkour_demo/backend/whitebox.py",
+          "parkour_demo/frontend/app_gpu.js",
+          "pk/skeleton_mannequin.json"
+        ]
+      }
+    },
+    "not_run": [
+      "Seven CUDA-only kernel/assembly checks; skipped because CUDA_VISIBLE_DEVICES was empty.",
+      "Concurrent trained-model CUDA Graph capture and replay on allocated GPUs.",
+      "Trained-model end-to-end browser FPS and long-session GPU/host resource measurements.",
+      "Hardware EGL driver-fault reproduction; software EGL and injected worker faults were tested instead."
+    ],
+    "storage_limits": "Only optimized raw-KV GPU storage is fixed. CPU archive, geometry storage and visibility work still grow; reference KV remains on GPU.",
+    "archive": "Existing external source ZIP was not overwritten; checkout manifests are refreshed separately."
+  }
+}

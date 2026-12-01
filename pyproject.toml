@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77", "packaging>=24.2", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freerun-world-model"
+version = "0.1.0"
+description = "Whitebox-conditioned parkour world model with 3D visibility-guided memory"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "licenses/*.txt"]
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+package-dir = {pk = "third_party/parkour/pk"}
+py-modules = ["precompute_wan_magpie", "precompute_wan_parkour", "prepare_parkour", "verify_parkour_cache",
+              "train_stage0_ref_magpie", "train_stage2_ref_magpie", "train_stage3_ref_magpie",
+              "train_stage0_parkour", "train_stage1_parkour", "train_stage2_parkour", "train_stage3_parkour"]
+
+[tool.setuptools.packages.find]
+where = [".", "third_party/parkour"]
+include = ["freerun*", "gamemaster*", "wancond*", "wanvendor*", "parkour_demo*", "web_demo*", "stage2_cd*", "stage3_dmd*", "scripts*", "pk"]
+exclude = ["*.tests*", "tests*"]
+
+[tool.setuptools.package-data]
+parkour_demo = ["frontend/*.js", "frontend/*.html", "frontend/*.css", "frontend/*.json"]
+web_demo = ["frontend/vendor/*.js", "frontend/vendor/*.txt"]
+pk = ["skeleton_mannequin.json", "README.md"]

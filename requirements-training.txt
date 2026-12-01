@@ -1,0 +1,8 @@
+-r requirements.txt
+accelerate>=1.15
+transformers>=5.20,<6
+ftfy>=6
+regex
+sentencepiece
+PyYAML>=6
+av>=16

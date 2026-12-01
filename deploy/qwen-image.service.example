@@ -1,0 +1,16 @@
+[Unit]
+Description=Parkour Qwen first-frame image worker
+After=network-online.target
+[Service]
+Type=simple
+User=parkour
+Group=parkour
+WorkingDirectory=/opt/parkour-world-model
+EnvironmentFile=/opt/parkour-world-model/.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/parkour-world-model/.venv-image/bin/python scripts/serve.py --qwen --host 127.0.0.1
+Restart=on-failure
+RestartSec=8
+TimeoutStopSec=40
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,2 @@
+# Optional Hugging Face dataset download client.
+huggingface-hub>=1,<3

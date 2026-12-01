@@ -1,0 +1,10 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Freerun Capture",
+  "Description": "Replay shared parkour episodes for paired RGB and semantic capture.",
+  "Category": "Capture",
+  "CanContainContent": false,
+  "Modules": [{"Name": "FreerunCapture", "Type": "Runtime", "LoadingPhase": "Default"}]
+}

@@ -1,0 +1,66 @@
+{
+  "repository": "dddb0513/parkour-world-model",
+  "files": [
+    {
+      "path": "stage0/dit_step10000.safetensors",
+      "stage": 0,
+      "variant": "student",
+      "step": 10000,
+      "bytes": 10000845664,
+      "sha256": "2bdfb5ef319147a762f628bbbb689ee8ba80151e1c1db38365a5d525620f6359"
+    },
+    {
+      "path": "stage1/dit_step6000.safetensors",
+      "stage": 1,
+      "variant": "student",
+      "step": 6000,
+      "bytes": 10000845664,
+      "sha256": "3b9d725c129b1d7a853771bb5108d3049632fa9f8b1cac82c9e6fd9f9da8ee28"
+    },
+    {
+      "path": "stage2/dit_step12000.safetensors",
+      "stage": 2,
+      "variant": "student",
+      "step": 12000,
+      "bytes": 10000845664,
+      "sha256": "4a93db53d772745c049450b164437ac71dadc5146bbc99da0570e2f690378bee"
+    },
+    {
+      "path": "stage2/ema_step12000.safetensors",
+      "stage": 2,
+      "variant": "ema",
+      "step": 12000,
+      "bytes": 10000845880,
+      "sha256": "d7650ab70587736d0a87786dbf7229d322d97b6ba6ec858b8ec40c9c9c66e967",
+      "tensor_payload_sha256": "7c44cc54ae4f753046fbb95e951a8f644ebf26192b045d92eb68e4e431788528"
+    },
+    {
+      "path": "stage3/dit_step500.safetensors",
+      "stage": 3,
+      "variant": "student",
+      "step": 500,
+      "bytes": 10000845664,
+      "sha256": "a35c1262d537fd708e12f7a986d12b84f2e8f3903ffdeadd9b7bf168619a0023"
+    },
+    {
+      "path": "stage3/ema_step500.safetensors",
+      "stage": 3,
+      "variant": "ema",
+      "step": 500,
+      "bytes": 10000845664,
+      "sha256": "4bd223dd5722591a16a92b676ae22bcb7062b1f7a330d417f9d0d227b419b480"
+    },
+    {
+      "path": "shared/Wan2.2_VAE.pth",
+      "role": "shared_vae",
+      "bytes": 2818839170,
+      "sha256": "20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36"
+    },
+    {
+      "path": "shared/text_table.pt",
+      "role": "fixed_scene_prompt",
+      "bytes": 8390933,
+      "sha256": "1f7f0b8303a996c09887d5802bb0b0f1086c55b9b3f8a3bc700e3da6140cdd2c"
+    }
+  ]
+}

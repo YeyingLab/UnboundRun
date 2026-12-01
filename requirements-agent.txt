@@ -1,0 +1,4 @@
+# Install CUDA PyTorch for the target driver first, in a separate agent environment.
+-r requirements.txt
+transformers==5.20.0
+accelerate==1.15.0

@@ -1,0 +1,457 @@
+{
+  "description": "SHA256 of source files before release portability changes. Source paths intentionally omitted.",
+  "files": [
+    {
+      "path": "gamemaster/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gamemaster/flow_match.py",
+      "source_sha256": "ad259f2da57500f21ac33280187ee35632066cb1714232e1bd8151233b56d0de"
+    },
+    {
+      "path": "gamemaster/models/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gamemaster/models/gamemaster_dit.py",
+      "source_sha256": "ba61b15909e0b17da0159d7143e7bc87008cd9a267ebd5aaab261b56fc203791"
+    },
+    {
+      "path": "wanvendor/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wanvendor/t5.py",
+      "source_sha256": "8b0cebf3192c542f92a344255a06c203df3ba24160715899a055cc8de0cd930f"
+    },
+    {
+      "path": "wanvendor/tokenizers.py",
+      "source_sha256": "cf5b189c1ae017326efadab2fc6380ba223fa7a59d0be6464bd264db53c76934"
+    },
+    {
+      "path": "wanvendor/vae2_2.py",
+      "source_sha256": "eab5ce4aa1ce03af2978f2a8e8364c419f5fbb8535d265ac86b0b02ddcf0c1f6"
+    },
+    {
+      "path": "stage2_cd/cd_gm.py",
+      "source_sha256": "5da6e9b93279b9f768e503ad44c55318258b263bfe2c98142f6ed937b8152f5c"
+    },
+    {
+      "path": "stage3_dmd/dmd_gm.py",
+      "source_sha256": "980294005d03ff3cfaa028d678ada3b05860c345f0d0751d3d05642b0bb6b076"
+    },
+    {
+      "path": "common/accelerate_fsdp.yaml",
+      "source_sha256": "5dda0d928582061936cdf512527620b546a40660119e80e0ed89e12c6a987e42"
+    },
+    {
+      "path": "common/accelerate_fsdp4.yaml",
+      "source_sha256": "02f20355599414203682b5232684045ec923da777875a815cbe98ecfd5190cc0"
+    },
+    {
+      "path": "common/accelerate_fsdp_dmd.yaml",
+      "source_sha256": "98f5103fe8f60bfafb0fbd40736ff9e13734e4a7253fb54d323d2a579aa4307d"
+    },
+    {
+      "path": "third_party/parkour/pk/README.md",
+      "source_sha256": "ddd3ea9a520b7a39127da4f9a0ff6e0f0028c10a54e7c2f6017321ecec121cf3"
+    },
+    {
+      "path": "third_party/parkour/pk/__init__.py",
+      "source_sha256": "e9a7b8d0bc65b075890b24aa4d1752c1810afba7e6d54ae5ff073a9bad50612d"
+    },
+    {
+      "path": "third_party/parkour/pk/dress.py",
+      "source_sha256": "94b666fe4f8821473c4a8c103a8abcdc10eb45f3550c4281ff970039239d8ef2"
+    },
+    {
+      "path": "third_party/parkour/pk/dynamics.py",
+      "source_sha256": "c0fe0a444ffa1e888af5ba692e46bd627d2ae3e45972d40a5b39f2f77dc027e8"
+    },
+    {
+      "path": "third_party/parkour/pk/episode.py",
+      "source_sha256": "159e709fb351d582c57a19fbbd08fb27542c61421d88794cdce7f11883d4e096"
+    },
+    {
+      "path": "third_party/parkour/pk/gen_run.py",
+      "source_sha256": "0d1742bef1ee6ca6bdf43bb690c63a156cd4d919907b8fc1423aa6a9bd0bdb71"
+    },
+    {
+      "path": "third_party/parkour/pk/make_control_video.py",
+      "source_sha256": "799c95fbc187e59414b8b03c74d4ef45b219ddd9b02240b85b8a3218f7f84c68"
+    },
+    {
+      "path": "third_party/parkour/pk/motion.py",
+      "source_sha256": "bdec186afc2529eaad45baec67c93c8c840053dd0e9095a3e3982bee80c136d0"
+    },
+    {
+      "path": "third_party/parkour/pk/render.py",
+      "source_sha256": "3e26a56dee207f268fb0de7f666cf46a3d7df1c349a81dcb00619dea6268a394"
+    },
+    {
+      "path": "third_party/parkour/pk/render_run.py",
+      "source_sha256": "48b0dbbf52446771b077f35af3108958b66882c0f538ccc64fc22a1a6d2d4e1e"
+    },
+    {
+      "path": "third_party/parkour/pk/rig.py",
+      "source_sha256": "9d21c62a8c7d47b5b04d04793aa6b25680b658d13e3217d7f17d7dd3dd1115b6"
+    },
+    {
+      "path": "third_party/parkour/pk/skeleton_mannequin.json",
+      "source_sha256": "eab02ff217a3708505dda0de0922198b80dc25c8288ac7faa28fd30250554289"
+    },
+    {
+      "path": "third_party/parkour/pk/world.py",
+      "source_sha256": "85dae11eb0b0f3a0780d3e4eee45e331cbf45a373e89235486bce5367777224d"
+    },
+    {
+      "path": "third_party/parkour/pk/world_base.py",
+      "source_sha256": "bd9c8fbabee1dcf64e4cdb91e2c0f460c8f9ab4f42a1521ca7efef338c0b5e64"
+    },
+    {
+      "path": "wancond/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wancond/cond.py",
+      "source_sha256": "bb2170233d70724a6fc2ac0c63fe5836ed92f3b213c491f09293df51f9046dd3"
+    },
+    {
+      "path": "wancond/magpie_data.py",
+      "source_sha256": "207d7bd244adf5c3dfc23b6820adae2264eaaaf2d578ada7398d82859f4bcb2d"
+    },
+    {
+      "path": "wancond/parkour_data.py",
+      "source_sha256": "c29719643e690a3ccefd556e1bdcfa9797a4f74b406eaa4be67233d34b54facd"
+    },
+    {
+      "path": "wancond/parkour_training.py",
+      "source_sha256": "0f6be9858d19dec2bc0b0fa835437ea6cc733c14b5752e67719116b6b22de1af"
+    },
+    {
+      "path": "wancond/paths.py",
+      "source_sha256": "0625536402be5b712a3ae680da8471620c7115a397257f2fac5b1b2bcf9ca324"
+    },
+    {
+      "path": "wancond/ref.py",
+      "source_sha256": "304fbcb0229281f625d56075ea6c78b48f928195f5b09cf8ee323ee586a3a28a"
+    },
+    {
+      "path": "parkour_demo/backend/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "parkour_demo/backend/config.py",
+      "source_sha256": "7f20824b7328717901595e997a7174fa6c4f6a77b540d0d4f8a8efcd51392827"
+    },
+    {
+      "path": "parkour_demo/backend/course_plan.py",
+      "source_sha256": "e047853317be241500c8d0fe71c9dddf859207d8664f5f0eca8cec8822921f4a"
+    },
+    {
+      "path": "parkour_demo/backend/courses.py",
+      "source_sha256": "90682a4cd5c54776ee5ae5c58df9231407c005bfbd8ab8c6c76ce9bb1071a7cc"
+    },
+    {
+      "path": "parkour_demo/backend/engine.py",
+      "source_sha256": "43723e74c75cea455499f00a89fdbc48da143b6c5a27dbe93ea627b4b404f738"
+    },
+    {
+      "path": "parkour_demo/backend/fast_memory.py",
+      "source_sha256": "0f027dbc5bf81efe210f2dbb20d207d75940169d0e2c1172f889380f9732a9d6"
+    },
+    {
+      "path": "parkour_demo/backend/fast_pipeline.py",
+      "source_sha256": "b9fceb1d53603ca990828a79b5806e55fd728d42085e30b22630bd38d2a20d6e"
+    },
+    {
+      "path": "parkour_demo/backend/fast_visibility.py",
+      "source_sha256": "7aa909e4f38fb5897c00e33c984a18832ac27a0a8504bafe81ea94d3b4bee9a3"
+    },
+    {
+      "path": "parkour_demo/backend/game_result.py",
+      "source_sha256": "1ff7078a5267457d8ea504d24ab988117d2b9f68fcc119a88a59a88397fab697"
+    },
+    {
+      "path": "parkour_demo/backend/packed_memory.py",
+      "source_sha256": "cd25616e969efc63a8d6be497c56f4b6c07c5dbc22823c796b5bc1ee351918d0"
+    },
+    {
+      "path": "parkour_demo/backend/player_feedback.py",
+      "source_sha256": "e128c32addd624cf2c57f85bf1808ff2fb9816069a70b15f09ba964c8d6389ca"
+    },
+    {
+      "path": "parkour_demo/backend/server.py",
+      "source_sha256": "2692b9be8a1c9b70ccf312f1d5c19fabce8396b5f69f0780da0f55ad25f8ed6a"
+    },
+    {
+      "path": "parkour_demo/backend/visibility_memory.py",
+      "source_sha256": "c6832675eb2dad075e0f3d37c633130f77b11e1a61f87ecec28400374dae3753"
+    },
+    {
+      "path": "parkour_demo/backend/whitebox.py",
+      "source_sha256": "769d7398a2d74a15419a474f721c0e363ef949fe4a93b8d800d511d9bd91770c"
+    },
+    {
+      "path": "parkour_demo/backend/wire.py",
+      "source_sha256": "178e3a38751113a1d68200e53780cbe22c2942e5b6b90713e8ff0240e59749bf"
+    },
+    {
+      "path": "parkour_demo/backend/world_agent.py",
+      "source_sha256": "eb62213cf9fe7cda5266a5173071de240702dc5c4af0a4b2a137ad574986097a"
+    },
+    {
+      "path": "parkour_demo/agent_backend/__init__.py",
+      "source_sha256": "198882582419fad0bef31f2d0eb68f3ffcfe32dc028d163fac416e0b1d8e194c"
+    },
+    {
+      "path": "parkour_demo/agent_backend/server.py",
+      "source_sha256": "ad32ad182da512da8e308289060b862e4dd82d9d078ed4fc29c5e034b33c4b47"
+    },
+    {
+      "path": "parkour_demo/frontend/app.js",
+      "source_sha256": "c0f92c8f45aec71dfb69d12600b3c082919d6b41b903751ff6c97aad51e3f57e"
+    },
+    {
+      "path": "parkour_demo/frontend/app_gpu.js",
+      "source_sha256": "aa70ba9db55a1f12ab41284ca4203c4010843d8f96a77981d8df4a3e2a2d7b65"
+    },
+    {
+      "path": "parkour_demo/frontend/index.html",
+      "source_sha256": "e9af48b39f51ae01e1dc28be5d4317f87ac0ec762fa7a948bd130a9b1892004f"
+    },
+    {
+      "path": "parkour_demo/frontend/play_feedback.js",
+      "source_sha256": "db50f52d082cbfb36bd6d376add823f2f4440dd47dd1f52a5cab0410a0218595"
+    },
+    {
+      "path": "parkour_demo/frontend/pose_world.js",
+      "source_sha256": "2548b73487274c3d5333e9359006d219428c664be0b4c92845aff09f182b78db"
+    },
+    {
+      "path": "parkour_demo/frontend/style.css",
+      "source_sha256": "13651e92b7cbd552e97a0837a831c335061e7d81b1c37904c0094d24ecf89491"
+    },
+    {
+      "path": "parkour_demo/frontend/training_meshes.json",
+      "source_sha256": "3f0c54da8388b70379eeefb374e0a495a66a415ddf13f4bb9d8d1f713deb0395"
+    },
+    {
+      "path": "parkour_demo/frontend/training_renderer.js",
+      "source_sha256": "ab5b72ef139c74bf707fea7d970917c09b128703c2632005d7a33261388b07a4"
+    },
+    {
+      "path": "parkour_demo/frontend/video_worker.js",
+      "source_sha256": "66077ae3fa10b913c98304258a88b231e646d76917a9a8d3d31d7dd26058b699"
+    },
+    {
+      "path": "parkour_demo/frontend/world.js",
+      "source_sha256": "01636e65a97ebede5c5bb93356e160f13fd3a829a2e82582a68c7ea0b9fbdaf3"
+    },
+    {
+      "path": "parkour_demo/frontend/world_agent.js",
+      "source_sha256": "3be25539d9370db89a2d32f5a3c73a5274edc81eb9648fe660d2614b070a50dc"
+    },
+    {
+      "path": "parkour_demo/frontend/world_training.js",
+      "source_sha256": "b861818b6b3ee4da784e33d2798e49536d2f2b97339ce9452ba4d868489fef0a"
+    },
+    {
+      "path": "parkour_demo/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "web_demo/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "web_demo/backend/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "web_demo/backend/local_image.py",
+      "source_sha256": "f67b9910f4c072d973396dd401d0b397875711007bca2cb2642da6e773f9cf5f"
+    },
+    {
+      "path": "web_demo/image_backend/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "web_demo/image_backend/server.py",
+      "source_sha256": "9a1910afdfc47b4e2b0851d442ed1b6f7e6e3709b2f839f29ac7697a11db623a"
+    },
+    {
+      "path": "web_demo/frontend/vendor/three.module.js",
+      "source_sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    },
+    {
+      "path": "web_demo/frontend/vendor/three.core.js",
+      "source_sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+    },
+    {
+      "path": "web_demo/frontend/vendor/THREE_LICENSE.txt",
+      "source_sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": ".gitignore",
+      "source_sha256": "aed05808588a2157a9d4383160101f7f26137c69ec7ab756e0cb590b56e88e92"
+    },
+    {
+      "path": ".env.example",
+      "source_sha256": "18624bdd5df0c01b3d51bd00681a5be0924c4ae41f3c8a66ccf17c28a9009275"
+    },
+    {
+      "path": "requirements.txt",
+      "source_sha256": "946a98cddb931e717e774259ce0f0bb13a0161f13fe1a5eb83f24e0faf927ebc"
+    },
+    {
+      "path": "requirements-training.txt",
+      "source_sha256": "77c98fba71c6754804c70e9e268a28b13ef298e702b4cae70800d5f74810349b"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "source_sha256": "6b59c0923f07a220310e992c1000e5c1c8f1127db08de211223cdf8e64aefc99"
+    },
+    {
+      "path": "requirements-image.txt",
+      "source_sha256": "e555df01a18d8a18c08886e28f96d183bd9a34b52ae2ca4e6bc10148d807bdcc"
+    },
+    {
+      "path": "requirements-modelscope.txt",
+      "source_sha256": "ea66783a6c2be0d2f0f7ae8ee78cbc15dcefafbc05b6c0ffcbeff1ced40ef503"
+    },
+    {
+      "path": "requirements-agent.txt",
+      "source_sha256": "408f1dba4a6181d6ad26882742c6ac74883c721c756f70f1c64d1e94410c8b0f"
+    },
+    {
+      "path": "prepare_parkour.py",
+      "source_sha256": "879e0b5073fac2926723b61be4e9762f91e54363112b4ce060396e53b8ae2093"
+    },
+    {
+      "path": "precompute_wan_parkour.py",
+      "source_sha256": "b29c8fc219982fdc3d0b5d6c4002625a65e4c9c9060afef69ac010547c55453a"
+    },
+    {
+      "path": "precompute_wan_magpie.py",
+      "source_sha256": "72655e708a0ac5f519bc9ea08b63d5f75e518ba82ac2c1b72a50c4ba31241ffe"
+    },
+    {
+      "path": "verify_parkour_cache.py",
+      "source_sha256": "61ef9d0c3eceff5e08404ce3f40a52dd0247fafadfbbefff6d64f47b5579d6c0"
+    },
+    {
+      "path": "train_stage0_parkour.py",
+      "source_sha256": "b255da424eb4e316a3607299c6868ee2fdb383f3433d228e475e322af16157ea"
+    },
+    {
+      "path": "train_stage1_parkour.py",
+      "source_sha256": "7acc04b2dec120bbc184f3965a4a2f9567f2e0af12786e3a67928e3cb365e2ba"
+    },
+    {
+      "path": "train_stage2_parkour.py",
+      "source_sha256": "d8b6c5614e7e77ee618b6f2f00c632c82e3148fed2cf1281e12b43e7e7c13b72"
+    },
+    {
+      "path": "train_stage3_parkour.py",
+      "source_sha256": "42d5f391b87bf1dbcdb9effbaf5cc59909924dc1a80f995a2282fd1628654f95"
+    },
+    {
+      "path": "train_stage0_ref_magpie.py",
+      "source_sha256": "553802f0dad2ab0ab654b66fcd2ee5e03195eccf5a79de6ef455568708a13a3d"
+    },
+    {
+      "path": "train_stage2_ref_magpie.py",
+      "source_sha256": "5b0cf596320e140d36a999000f406d19e8bdb0c2d75132e86a22e5bfad559702"
+    },
+    {
+      "path": "train_stage3_ref_magpie.py",
+      "source_sha256": "883c1d25d2d396146ab38e6b7cb1a6fa766a43a1a515e5594b03b42b5f86ae7a"
+    },
+    {
+      "path": "scripts/serve.py",
+      "source_sha256": "317073a1d3c3424e27d222a90daa96c9630d47e199499285dbac86ee08b3804c"
+    },
+    {
+      "path": "scripts/prepare_demo_text.py",
+      "source_sha256": "f02ab671be38a3f7601280a78a0a8fce8559ec0fd1b70e287a7ecd023486c94a"
+    },
+    {
+      "path": "scripts/download_weights.py",
+      "source_sha256": "e3a51209fe7d8af9f81562512ccf1695094084dbbff3d7ecfe949fed93e55d99"
+    },
+    {
+      "path": "scripts/parkour_pipeline.py",
+      "source_sha256": "6fdcad92659a4419e8b277871c54b30eb93ce7cd2560e12631d67797edf081c5"
+    },
+    {
+      "path": "scripts/run_parkour.sh",
+      "source_sha256": "6ac08e5766459f195912e2733939778fdeae26b585db3688169e1c52b492b283"
+    },
+    {
+      "path": "tests/test_parkour.py",
+      "source_sha256": "ddbdf7f50d93997e0ed3f236b4f7f517ff33dbce0834d3746b78943bb3c42554"
+    },
+    {
+      "path": "tests/test_parkour_training.py",
+      "source_sha256": "a21d2e1b3b04b9b84ba669f476357dfac53012fd4a8ef49e0c10e2d57c25f93a"
+    },
+    {
+      "path": "tests/test_streaming.py",
+      "source_sha256": "83a0d3dc34e640df8a0d34eb808af027e83438f3188674629d03c2a594b5bcf2"
+    },
+    {
+      "path": "tests/test_weight_download.py",
+      "source_sha256": "dad19b38a88444382b76a7c0aec88f41b64d06e5d3bec3f4d8dee16211d3cd3e"
+    },
+    {
+      "path": "tests/test_local_image.py",
+      "source_sha256": "dae904c39dad15aada621d300cdbeb6e90947584cdc195995491573880edde4c"
+    },
+    {
+      "path": "parkour_demo/tests/test_world_agent.py",
+      "source_sha256": "f6349bb2d197f79dd1638faa85e802f548a486e693ad56c72cb9ad53159b0869"
+    },
+    {
+      "path": "parkour_demo/tests/test_game_result.py",
+      "source_sha256": "9a1221e1cb32bf7e2ba055b59905e9f01e811b5220d9142c667e7b190ed4abb8"
+    },
+    {
+      "path": "parkour_demo/tests/native_course_hashes.json",
+      "source_sha256": "66f55ea92f2005467e2b43b1d7925ae865a5bd006bda73bb373c38037e7159c3"
+    },
+    {
+      "path": "parkour_demo/tests/test_visibility_memory.py",
+      "source_sha256": "10fb655d20cb5e392bd37abdb7d98a68e34d06a5307c5f1757ef0560b8d6d28d"
+    },
+    {
+      "path": "parkour_demo/tests/test_fast_memory.py",
+      "source_sha256": "f4e0e835175c4be27743d6f6e64c2a2276e85bd5a54a2ed50ec31a66af28f922"
+    },
+    {
+      "path": "parkour_demo/tests/test_packed_memory.py",
+      "source_sha256": "b3ed51aa7364853ea8c0b9a76b35c14bd8fade31401c5ecda653da57c3082a18"
+    },
+    {
+      "path": "parkour_demo/tests/test_play_feedback.mjs",
+      "source_sha256": "f1e4fdbdad17b27ac10816c7712f4a9259cd1b6f09c8e3d69e777c176aa2f832"
+    },
+    {
+      "path": "deploy/parkour.service.example",
+      "source_sha256": "9dcc2a4486ea07bc11ab362d6352024e3eb9223f12293a3b7786a6ad3d9d45dc"
+    },
+    {
+      "path": "deploy/qwen-image.service.example",
+      "source_sha256": "5871ba8d069877614594bcffae48eac3466da11d68c9074d468662624e7753e3"
+    },
+    {
+      "path": "data_pipeline/post/export_pk.py",
+      "source_sha256": "dd7eef2e02841e33565022805b2989697f004db9b14a3357c347364a5cfbc84c"
+    },
+    {
+      "path": "data_pipeline/post/post_pk3_pool.py",
+      "source_sha256": "2574074c8b74c43d16caadaa6fd3e11cae1b83526814d5e7a26bc57add746db0"
+    }
+  ]
+}
