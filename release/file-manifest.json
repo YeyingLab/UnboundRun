@@ -8,8 +8,8 @@
     },
     {
       "path": ".github/workflows/software-checks.yml",
-      "bytes": 995,
-      "sha256": "63ac0d99ec5be5a710f93d19230aad2abe7c2659ac51ab3c96b4ef02a651b339"
+      "bytes": 993,
+      "sha256": "f312f03aa0adfdb7f8c831a2bf1ef433c10b304a7e1c094a6459543b27844e13"
     },
     {
       "path": ".gitignore",
@@ -610,11 +610,6 @@
       "path": "requirements/training.txt",
       "bytes": 107,
       "sha256": "2ebf70ed1ab36c0efa9f2e426655b6b63f73821d7d233fc5ec8ee2c248fec349"
-    },
-    {
-      "path": "requirements-dev.txt",
-      "bytes": 24,
-      "sha256": "5461493b272d8de1bb6f7408600b5fa93ddd97fdaddb8a6516713cf9bd8b4473"
     },
     {
       "path": "requirements.txt",
