@@ -17,9 +17,6 @@ dependencies = {file = ["requirements.txt"]}
 
 [tool.setuptools]
 package-dir = {pk = "third_party/parkour/pk"}
-py-modules = ["precompute_wan_magpie", "precompute_wan_parkour", "prepare_parkour", "verify_parkour_cache",
-              "train_stage0_ref_magpie", "train_stage2_ref_magpie", "train_stage3_ref_magpie",
-              "train_stage0_parkour", "train_stage1_parkour", "train_stage2_parkour", "train_stage3_parkour"]
 
 [tool.setuptools.packages.find]
 where = [".", "third_party/parkour"]

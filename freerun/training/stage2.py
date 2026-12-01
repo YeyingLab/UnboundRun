@@ -1,4 +1,4 @@
-"""Stage 2 consistency distillation with Magpie video conditions and global references."""
+"""Distill the causal Parkour teacher into a few-step student."""
 import argparse
 import gc
 import json
@@ -10,10 +10,11 @@ import torch
 
 from gamemaster.flow_match import FlowMatchScheduler
 from gamemaster.models.gamemaster_dit import GameMasterDiT, ti2v_5b_config, tiny_config
-from precompute_wan_magpie import atomic_save
+from wancond.cache_io import atomic_save
 from stage2_cd.cd_gm import cd_axis, cd_generator_loss, ema_update
 from wancond.cond import attach_cond
-from wancond.magpie_data import WanCondData, cache_splits, collate
+from wancond.cached_dataset import WanCondData, cache_splits, collate
+from wancond.parkour_training import CONDITIONING, DATASET, check_training_cache
 
 
 def loss_for_batch(student, ema, teacher, batch, negative, sigmas, timesteps, index, guidance):
@@ -34,8 +35,7 @@ def load_model(config, path, master=True):
     return model
 
 
-def main(dataset=None):
-    is_parkour = dataset == 'parkour_v3'
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--data', required=True)
     parser.add_argument('--out', type=Path, required=True)
@@ -58,17 +58,15 @@ def main(dataset=None):
     parser.add_argument('--log_every', type=int, default=20)
     parser.add_argument('--num_workers', type=int, default=4)
     parser.add_argument('--seed', type=int, default=0)
-    parser.add_argument('--dry_run', action='store_true', help='tiny models with real Magpie caches')
+    parser.add_argument('--dry_run', action='store_true', help='tiny models with real Parkour caches')
     args = parser.parse_args()
     if (min(args.max_steps, args.batch_size, args.grad_accum, args.val_every, args.log_every, args.keep_ema) < 1
             or args.discrete_cd_N < 2 or min(args.save_every, args.student_save_every, args.warmup, args.ema_start, args.val_batches) < 0
             or not 0 <= args.ema_decay < 1):
         parser.error('Invalid training arguments')
-    if is_parkour:
-        from wancond.parkour_training import check_training_cache
-        check_training_cache(args.data)
-        if (args.out / 'split.json').exists() or (args.out / 'metrics.jsonl').exists():
-            parser.error('Training output exists; choose a fresh directory')
+    check_training_cache(args.data)
+    if (args.out / 'split.json').exists() or (args.out / 'metrics.jsonl').exists():
+        parser.error('Training output exists; choose a fresh directory')
     train, val = cache_splits(args.data)
     dataset, validation = WanCondData(args.data, train), WanCondData(args.data, val)
     dataset[0]
@@ -97,8 +95,7 @@ def main(dataset=None):
     if accelerator.is_main_process:
         split_info = dict(train=train, val=val, args={k:str(v) if isinstance(v, Path) else v for k,v in vars(args).items()},
                           stage=2, world_size=accelerator.num_processes)
-        if is_parkour:
-            split_info.update(dataset='parkour_v3', conditioning=['whitebox_video', 'clip_first_rgb', 'prompt'])
+        split_info.update(dataset=DATASET, conditioning=CONDITIONING)
         atomic_save(split_info, args.out / 'split.json')
     log(f'Stage 2 CD; train {len(train)}, val {len(val)}; world {accelerator.num_processes}; N={args.discrete_cd_N}')
     dl = torch.utils.data.DataLoader(dataset, batch_size=args.batch_size, shuffle=True, num_workers=args.num_workers,

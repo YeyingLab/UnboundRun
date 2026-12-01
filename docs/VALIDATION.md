@@ -4,7 +4,7 @@ These checks validate installation, interfaces and software behavior. The source
 
 ## CPU checks
 
-Install `requirements-dev.txt` (including the dependencies for tiny training checks), then run from the checkout root:
+Install `requirements/dev.txt` (including the dependencies for tiny training checks), then run from the checkout root:
 
 ```bash
 CUDA_VISIBLE_DEVICES='' python -m unittest discover -s tests -v
@@ -26,4 +26,4 @@ On an allocated CUDA device, run the same memory test modules without hiding CUD
 
 The original capture actor is supplied as Unreal source. Its standalone plugin packaging requires a separate Windows/UE build validation. Model quality training and full GPU browser sessions are not automatically launched during packaging.
 
-Packaging results and their exact scope are recorded in `RELEASE_VALIDATION.json`.
+The [release validation record](../release/validation.json) documents the checks performed during the initial source packaging and deployment fixes. It uses the entry point names from those releases.

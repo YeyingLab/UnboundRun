@@ -12,11 +12,11 @@ import torch
 
 from gamemaster.flow_match import FlowMatchScheduler
 from gamemaster.models.gamemaster_dit import GameMasterDiT, tiny_config
-from precompute_wan_magpie import identity
-from train_stage0_ref_magpie import stage0_loss, stage1_loss
-from verify_parkour_cache import verify
+from wancond.cache_io import identity
+from freerun.training.teacher import stage0_loss, stage1_loss
+from freerun.training.verify_cache import verify
 from wancond.cond import attach_cond
-from wancond.magpie_data import collate, WanCondData, cache_splits
+from wancond.cached_dataset import collate, WanCondData, cache_splits
 from wancond.parkour_data import (DATASET, REFERENCE_TYPE, FrameReader, cache_entry,
                                  encode_clip, load_rows, prepare, validate_cached_clip)
 

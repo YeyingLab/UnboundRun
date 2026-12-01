@@ -14,7 +14,7 @@ import time
 
 PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT))
-from precompute_wan_magpie import atomic_save
+from wancond.cache_io import atomic_save
 from wancond.parkour_training import build_plan, choose_freest_gpus, training_command, validate_stage
 from wancond.paths import DEFAULT_CHECKPOINT, check_checkpoint
 

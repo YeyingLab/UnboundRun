@@ -7,7 +7,7 @@ sys.path.insert(0, str(root))
 from dotenv import load_dotenv
 load_dotenv(root / '.env')
 from parkour_demo.backend.engine import SCENE_PROMPT, TEXT_PATH
-from precompute_wan_magpie import encode_text
+from wancond.cache_io import encode_text
 from wancond.paths import DEFAULT_CHECKPOINT, check_checkpoint
 
 parser = argparse.ArgumentParser(description=__doc__)

@@ -1,4 +1,4 @@
-"""Validated Magpie caches, with the source train/validation split preserved."""
+"""Load and validate cached whitebox, RGB, reference and text latents."""
 import json
 from pathlib import Path
 import torch

@@ -10,7 +10,7 @@ import numpy as np
 from PIL import Image, ImageOps
 import torch
 
-from precompute_wan_magpie import atomic_save, fingerprint, identity
+from wancond.cache_io import atomic_save, fingerprint, identity
 from wancond.paths import USER_ROOT
 
 DEFAULT_PARKOUR = Path(os.environ.get('PARKOUR_DATA', USER_ROOT / 'data/GameCrafter-Parkour-v3'))

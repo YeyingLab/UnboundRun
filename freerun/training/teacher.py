@@ -1,4 +1,4 @@
-"""Magpie global-reference training with source-held-out validation (stage 0 or 1)."""
+"""Train the bidirectional or causal Parkour teacher with a global style reference."""
 import argparse
 import json
 import os
@@ -8,8 +8,9 @@ import torch
 from gamemaster.models.gamemaster_dit import GameMasterDiT, ti2v_5b_config, tiny_config
 from gamemaster.flow_match import FlowMatchScheduler
 from wancond.cond import attach_cond, load_official, cat_cond
+from wancond.cached_dataset import WanCondData, cache_splits, collate
+from wancond.parkour_training import CONDITIONING, DATASET, check_training_cache
 from wancond.paths import DEFAULT_CHECKPOINT, check_checkpoint
-from wancond.magpie_data import WanCondData, collate, cache_splits
 
 
 def stage0_loss(model, sched, latent, cond, context, p_first, ref, per_sample=False):
@@ -77,7 +78,7 @@ def validate(accel, model, scheduler, loader, args, stage):
     return values.mean().item(), len(values)
 
 
-def main(stage=0, dataset=None):
+def main(stage):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--data', required=True)
     ap.add_argument('--out', required=True)
@@ -88,7 +89,7 @@ def main(stage=0, dataset=None):
     ap.add_argument('--grad_accum', type=int, default=1)
     ap.add_argument('--max_steps', type=int, default=10000 if stage == 0 else 6000)
     ap.add_argument('--warmup', type=int, default=200)
-    ap.add_argument('--p_first', type=float, default=1. if dataset == 'parkour_v3' else .9)
+    ap.add_argument('--p_first', type=float, default=1.)
     ap.add_argument('--save_every', type=int, default=1000, help='0 disables checkpoint saves')
     ap.add_argument('--log_every', type=int, default=20)
     ap.add_argument('--val_every', type=int, default=500)
@@ -103,13 +104,11 @@ def main(stage=0, dataset=None):
         ap.error('Invalid batch/interval/step/probability arguments')
     if stage == 1 and not a.init:
         ap.error('Stage 1 requires a stage-0 --init checkpoint')
-    if dataset == 'parkour_v3':
-        from wancond.parkour_training import check_training_cache
-        check_training_cache(a.data)
-        if a.p_first != 1.:
-            ap.error('Parkour always supplies the first RGB frame: require --p_first 1')
-        if (Path(a.out) / 'metrics.jsonl').exists() or (Path(a.out) / 'split.json').exists():
-            ap.error('Training output already exists; choose a fresh --out directory')
+    check_training_cache(a.data)
+    if a.p_first != 1.:
+        ap.error('Parkour always supplies the first RGB frame: require --p_first 1')
+    if (Path(a.out) / 'metrics.jsonl').exists() or (Path(a.out) / 'split.json').exists():
+        ap.error('Training output already exists; choose a fresh --out directory')
     train, val = cache_splits(a.data)
     training, validation = WanCondData(a.data, train), WanCondData(a.data, val)
     if len(training) < a.batch_size:
@@ -151,14 +150,11 @@ def main(stage=0, dataset=None):
         log(f'Initialized weights from {a.init}; optimizer restarts')
     model.use_gradient_checkpointing = True
     if accel.is_main_process:
-        split_info = dict(train=train, val=val, args=vars(a), stage=stage)
-        if dataset == 'parkour_v3':
-            split_info.update(dataset=dataset, conditioning=['whitebox_video', 'clip_first_rgb', 'prompt'],
-                              world_size=accel.num_processes)
+        split_info = dict(train=train, val=val, args=vars(a), stage=stage,
+                          dataset=DATASET, conditioning=CONDITIONING, world_size=accel.num_processes)
         (output / 'split.json').write_text(json.dumps(split_info, indent=2))
     log(f'Stage {stage}; source train {len(train)}, val {len(val)}; world {accel.num_processes}')
-    if dataset == 'parkour_v3':
-        log('Parkour inputs: whitebox video + clip-first RGB global style image + prompt; p_first=1')
+    log('Parkour inputs: whitebox video + clip-first RGB global style image + prompt; p_first=1')
     dl = torch.utils.data.DataLoader(training, batch_size=a.batch_size, shuffle=True, num_workers=a.num_workers,
                                    collate_fn=collate, drop_last=False, pin_memory=accel.device.type == 'cuda')
     vl = torch.utils.data.DataLoader(validation, batch_size=a.batch_size, shuffle=False, num_workers=a.num_workers,
@@ -216,7 +212,3 @@ def main(stage=0, dataset=None):
             accel.wait_for_everyone()
     log(f'STAGE{stage}_DONE')
     accel.end_training()
-
-
-if __name__ == '__main__':
-    main()

@@ -1,4 +1,4 @@
-"""Magpie Self-Forcing DMD: causal student, bidirectional scores, aligned video/reference conditions."""
+"""Train the Parkour student with self-forcing distribution matching."""
 import argparse
 import gc
 import json
@@ -10,10 +10,11 @@ import torch
 
 from gamemaster.flow_match import FlowMatchScheduler
 from gamemaster.models.gamemaster_dit import GameMasterDiT, tiny_config, ti2v_5b_config
-from precompute_wan_magpie import atomic_save
+from wancond.cache_io import atomic_save
 from stage3_dmd.dmd_gm import self_forcing_rollout, dmd_generator_loss, critic_loss, ema_update
 from wancond.cond import attach_cond
-from wancond.magpie_data import WanCondData, cache_splits, collate
+from wancond.cached_dataset import WanCondData, cache_splits, collate
+from wancond.parkour_training import CONDITIONING, DATASET, check_training_cache
 
 
 def load_model(config, path, causal, master=True):
@@ -32,16 +33,15 @@ def clip_grad(model):
     return torch.nn.utils.clip_grad_norm_(model.parameters(), 10.)
 
 
-def training_loader(dataset, batch_size, num_workers, keep_partial=False):
+def training_loader(dataset, batch_size, num_workers):
     # Accelerate pads a partial distributed batch when drop_last=False. This also
     # keeps a two-clip Parkour preflight nonempty when distributed over four ranks.
     return torch.utils.data.DataLoader(dataset, batch_size=batch_size, shuffle=True,
                                       num_workers=num_workers, collate_fn=collate,
-                                      pin_memory=True, drop_last=not keep_partial)
+                                      pin_memory=True, drop_last=False)
 
 
-def main(dataset=None):
-    is_parkour = dataset == 'parkour_v3'
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--data', required=True)
     parser.add_argument('--out', type=Path, required=True)
@@ -67,7 +67,7 @@ def main(dataset=None):
     parser.add_argument('--num_workers', type=int, default=4)
     parser.add_argument('--log_every', type=int, default=10)
     parser.add_argument('--seed', type=int, default=0)
-    parser.add_argument('--dry_run', action='store_true', help='tiny architecture, real Magpie cache (matching tiny checkpoints required)')
+    parser.add_argument('--dry_run', action='store_true', help='tiny architecture, real Parkour cache (matching tiny checkpoints required)')
     args = parser.parse_args()
     denoise = [float(v) for v in args.denoise_list.split(',')]
     if (min(args.max_steps, args.num_gen_frames, args.grad_horizon, args.critic_steps, args.keep_aux,
@@ -79,11 +79,9 @@ def main(dataset=None):
             or any(not 0 < t <= 1000 for t in denoise)
             or any(a <= b for a, b in zip(denoise, denoise[1:]))):
         parser.error('Invalid DMD settings or rollout beyond available aligned conditions')
-    if is_parkour:
-        from wancond.parkour_training import check_training_cache
-        check_training_cache(args.data)
-        if (args.out / 'split.json').exists() or (args.out / 'metrics.jsonl').exists():
-            parser.error('Training output exists; choose a fresh directory')
+    check_training_cache(args.data)
+    if (args.out / 'split.json').exists() or (args.out / 'metrics.jsonl').exists():
+        parser.error('Training output exists; choose a fresh directory')
     train, val = cache_splits(args.data)
     dataset = WanCondData(args.data, train)
     if dataset[0]['latent'].shape[1] < 1 + args.num_gen_frames:
@@ -116,13 +114,12 @@ def main(dataset=None):
                          self_rollout_frames=args.num_gen_frames, anchor_frames=1,
                          scoring='bidirectional teacher/critic; clean first frame; shared timestep',
                          validation='finite losses/gradients, aligned conditions, no video inference during training')
-        if is_parkour:
-            split_info.update(dataset='parkour_v3', conditioning=['whitebox_video', 'clip_first_rgb', 'prompt'])
+        split_info.update(dataset=DATASET, conditioning=CONDITIONING)
         atomic_save(split_info, args.out / 'split.json')
     log(f'Stage 3 DMD; student/EMA <- {args.student_ckpt}; bidirectional teacher/critic <- {args.teacher_ckpt}')
     log(f'train={len(train)}, preserved held-out val={len(val)}, world={accelerator.num_processes}; '
         f'rollout={args.num_gen_frames} + one real anchor; denoise={denoise}; grad_horizon={args.grad_horizon}; critic_steps={args.critic_steps}')
-    dl = training_loader(dataset, args.batch_size, args.num_workers, keep_partial=is_parkour)
+    dl = training_loader(dataset, args.batch_size, args.num_workers)
     opt_g = torch.optim.AdamW(student.parameters(), lr=args.lr, weight_decay=.01, betas=(0.0, .999))
     opt_c = torch.optim.AdamW(critic.parameters(), lr=args.lr_critic, weight_decay=.01, betas=(0.0, .999))
     warmup = lambda step: min(1., (step + 1) / max(1, args.warmup))

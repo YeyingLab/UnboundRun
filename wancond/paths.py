@@ -1,11 +1,10 @@
-"""Project-local defaults; all active Magpie entry points also accept CLI overrides."""
+"""Project-local paths for the Parkour dataset and Wan checkpoint."""
 import os
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
 USER_ROOT = Path(os.environ.get('PARKOUR_USER_ROOT', PROJECT))
 DEFAULT_CHECKPOINT = Path(os.environ.get('WAN_CHECKPOINT', PROJECT / 'models/Wan2.2-TI2V-5B'))
-DEFAULT_DATA = Path(os.environ.get('MAGPIE_DATA', USER_ROOT / 'data/Magpie_lite_processed'))
 
 
 def check_checkpoint(path, components=('vae', 'text', 'dit')):

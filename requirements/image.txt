@@ -1,5 +1,5 @@
 # Use a separate .venv-image; tested Qwen stack from the deployed worker.
--r requirements.txt
+-r ../requirements.txt
 diffusers @ git+https://github.com/huggingface/diffusers.git@d42ebf9c6e0b46103b74283f5324357a67acaa04
 transformers==5.20.0
 huggingface-hub==2.2.0

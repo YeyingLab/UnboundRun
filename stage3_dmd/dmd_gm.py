@@ -3,7 +3,7 @@
 The causal student uses committed KV history. Frozen teacher and trainable critic
 score full clips with channels-first Wan latents, aligned per-frame text and a clean
 first frame. The loss and rollout preserve whitebox and style-reference conditions.
-The public training entry point is train_stage3_parkour.py; see docs/TRAINING.md.
+Run the Parkour stage with python -m freerun.training.stage3; see docs/TRAINING.md.
 """
 from collections import UserDict
 import os
@@ -95,7 +95,7 @@ def self_forcing_rollout(student, initial_latent, prompt_embeds, num_gen_frames,
     if ref is not None and prompt_embeds.ndim != 3:
         raise ValueError('Reference rollout requires shared clip text')
     if cond is not None and vae is not None and reanchor_every > 0:
-        raise ValueError('Magpie rollout uses no VAE re-anchor')
+        raise ValueError('Parkour rollout uses no VAE re-anchor')
     nsteps = len(denoising_steps)
     sig = sched.sigmas.to(dev, torch.float32)
     tsteps = sched.timesteps.to(dev, torch.float32)

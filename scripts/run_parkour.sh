@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 PROJECT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
-USER_DIR="$(dirname -- "$(dirname -- "$PROJECT_DIR")")"
 WAN_PYTHON="${WAN_PYTHON:-$PROJECT_DIR/.venv/bin/python}"
 PARKOUR_DATA="${PARKOUR_DATA:-$PROJECT_DIR/data/GameCrafter-Parkour-v3}"
 PARKOUR_METADATA="${PARKOUR_METADATA:-$PARKOUR_DATA/wancond_parkour_metadata/metadata_all.jsonl}"
@@ -19,10 +18,10 @@ command="${1:-help}"
 if (($#)); then shift; fi
 case "$command" in
   prepare)
-    "$WAN_PYTHON" prepare_parkour.py --data-root "$PARKOUR_DATA" --out "$(dirname -- "$PARKOUR_METADATA")" "$@"
+    "$WAN_PYTHON" -m freerun.training.prepare_data --data-root "$PARKOUR_DATA" --out "$(dirname -- "$PARKOUR_METADATA")" "$@"
     ;;
   verify)
-    "$WAN_PYTHON" verify_parkour_cache.py --data "$PARKOUR_CACHE" --metadata "$PARKOUR_METADATA" "$@"
+    "$WAN_PYTHON" -m freerun.training.verify_cache --data "$PARKOUR_CACHE" --metadata "$PARKOUR_METADATA" "$@"
     ;;
   text|precompute|train0|train1|train2|train3)
     : "${PARKOUR_GPUS:?Set PARKOUR_GPUS to the GPU indices allocated to this job}"
@@ -31,13 +30,13 @@ case "$command" in
       if [[ ! "$gpu" =~ ^[0-9]+$ ]]; then echo 'PARKOUR_GPUS must contain comma-separated GPU indices' >&2; exit 2; fi
     done
     if [[ "$command" == text ]]; then
-      CUDA_VISIBLE_DEVICES="${gpu_list[0]}" "$WAN_PYTHON" precompute_wan_parkour.py \
+      CUDA_VISIBLE_DEVICES="${gpu_list[0]}" "$WAN_PYTHON" -m freerun.training.precompute \
         "$PARKOUR_METADATA" "$PARKOUR_CACHE" --text "$@"
     elif [[ "$command" == precompute ]]; then
       pids=()
       trap 'for pid in "${pids[@]}"; do kill "$pid" 2>/dev/null || true; done' EXIT INT TERM
       for rank in "${!gpu_list[@]}"; do
-        CUDA_VISIBLE_DEVICES="${gpu_list[$rank]}" "$WAN_PYTHON" precompute_wan_parkour.py \
+        CUDA_VISIBLE_DEVICES="${gpu_list[$rank]}" "$WAN_PYTHON" -m freerun.training.precompute \
           "$PARKOUR_METADATA" "$PARKOUR_CACHE" --rank "$rank" --world "${#gpu_list[@]}" "$@" &
         pids+=("$!")
       done
@@ -45,15 +44,15 @@ case "$command" in
       pids=()
     else
       stage="${command#train}"
-      fsdp_config=common/accelerate_fsdp4.yaml
-      if [[ "$stage" == 2 || "$stage" == 3 ]]; then fsdp_config=common/accelerate_fsdp_dmd.yaml; fi
+      fsdp_config=configs/training/accelerate_fsdp4.yaml
+      if [[ "$stage" == 2 || "$stage" == 3 ]]; then fsdp_config=configs/training/accelerate_fsdp_dmd.yaml; fi
       if ((${#gpu_list[@]} == 1)); then
-        exec env CUDA_VISIBLE_DEVICES="$PARKOUR_GPUS" "$WAN_PYTHON" "train_stage${stage}_parkour.py" \
+        exec env CUDA_VISIBLE_DEVICES="$PARKOUR_GPUS" "$WAN_PYTHON" -m "freerun.training.stage${stage}" \
           --data "$PARKOUR_CACHE" --out "$PARKOUR_RUN" "$@"
       else
         exec env CUDA_VISIBLE_DEVICES="$PARKOUR_GPUS" "$WAN_PYTHON" -m accelerate.commands.launch \
           --config_file "$fsdp_config" --num_processes "${#gpu_list[@]}" \
-          --main_process_port "$PARKOUR_PORT" "train_stage${stage}_parkour.py" \
+          --main_process_port "$PARKOUR_PORT" --module "freerun.training.stage${stage}" \
           --data "$PARKOUR_CACHE" --out "$PARKOUR_RUN" "$@"
       fi
     fi

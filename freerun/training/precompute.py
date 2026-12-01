@@ -7,7 +7,7 @@ import time
 
 import torch
 
-from precompute_wan_magpie import atomic_save, encode_text, identity, select_rows
+from wancond.cache_io import atomic_save, encode_text, identity, select_rows
 from wancond.parkour_data import (DATASET, REFERENCE_TYPE, FrameReader, cache_entry,
                                  encode_clip, load_rows, validate_cached_clip)
 from wancond.paths import DEFAULT_CHECKPOINT, check_checkpoint

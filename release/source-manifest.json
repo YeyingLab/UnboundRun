@@ -1,5 +1,5 @@
 {
-  "description": "SHA256 of source files before release portability changes. Source paths intentionally omitted.",
+  "description": "Source hashes before portability changes, indexed by current path. Original machine paths are omitted.",
   "files": [
     {
       "path": "gamemaster/__init__.py",
@@ -42,15 +42,15 @@
       "source_sha256": "980294005d03ff3cfaa028d678ada3b05860c345f0d0751d3d05642b0bb6b076"
     },
     {
-      "path": "common/accelerate_fsdp.yaml",
+      "path": "configs/training/accelerate_fsdp.yaml",
       "source_sha256": "5dda0d928582061936cdf512527620b546a40660119e80e0ed89e12c6a987e42"
     },
     {
-      "path": "common/accelerate_fsdp4.yaml",
+      "path": "configs/training/accelerate_fsdp4.yaml",
       "source_sha256": "02f20355599414203682b5232684045ec923da777875a815cbe98ecfd5190cc0"
     },
     {
-      "path": "common/accelerate_fsdp_dmd.yaml",
+      "path": "configs/training/accelerate_fsdp_dmd.yaml",
       "source_sha256": "98f5103fe8f60bfafb0fbd40736ff9e13734e4a7253fb54d323d2a579aa4307d"
     },
     {
@@ -118,7 +118,7 @@
       "source_sha256": "bb2170233d70724a6fc2ac0c63fe5836ed92f3b213c491f09293df51f9046dd3"
     },
     {
-      "path": "wancond/magpie_data.py",
+      "path": "wancond/cached_dataset.py",
       "source_sha256": "207d7bd244adf5c3dfc23b6820adae2264eaaaf2d578ada7398d82859f4bcb2d"
     },
     {
@@ -306,67 +306,59 @@
       "source_sha256": "946a98cddb931e717e774259ce0f0bb13a0161f13fe1a5eb83f24e0faf927ebc"
     },
     {
-      "path": "requirements-training.txt",
+      "path": "requirements/training.txt",
       "source_sha256": "77c98fba71c6754804c70e9e268a28b13ef298e702b4cae70800d5f74810349b"
     },
     {
-      "path": "requirements-dev.txt",
+      "path": "requirements/dev.txt",
       "source_sha256": "6b59c0923f07a220310e992c1000e5c1c8f1127db08de211223cdf8e64aefc99"
     },
     {
-      "path": "requirements-image.txt",
+      "path": "requirements/image.txt",
       "source_sha256": "e555df01a18d8a18c08886e28f96d183bd9a34b52ae2ca4e6bc10148d807bdcc"
     },
     {
-      "path": "requirements-modelscope.txt",
+      "path": "requirements/modelscope.txt",
       "source_sha256": "ea66783a6c2be0d2f0f7ae8ee78cbc15dcefafbc05b6c0ffcbeff1ced40ef503"
     },
     {
-      "path": "requirements-agent.txt",
+      "path": "requirements/agent.txt",
       "source_sha256": "408f1dba4a6181d6ad26882742c6ac74883c721c756f70f1c64d1e94410c8b0f"
     },
     {
-      "path": "prepare_parkour.py",
+      "path": "freerun/training/prepare_data.py",
       "source_sha256": "879e0b5073fac2926723b61be4e9762f91e54363112b4ce060396e53b8ae2093"
     },
     {
-      "path": "precompute_wan_parkour.py",
+      "path": "freerun/training/precompute.py",
       "source_sha256": "b29c8fc219982fdc3d0b5d6c4002625a65e4c9c9060afef69ac010547c55453a"
     },
     {
-      "path": "precompute_wan_magpie.py",
+      "path": "wancond/cache_io.py",
       "source_sha256": "72655e708a0ac5f519bc9ea08b63d5f75e518ba82ac2c1b72a50c4ba31241ffe"
     },
     {
-      "path": "verify_parkour_cache.py",
+      "path": "freerun/training/verify_cache.py",
       "source_sha256": "61ef9d0c3eceff5e08404ce3f40a52dd0247fafadfbbefff6d64f47b5579d6c0"
     },
     {
-      "path": "train_stage0_parkour.py",
+      "path": "freerun/training/stage0.py",
       "source_sha256": "b255da424eb4e316a3607299c6868ee2fdb383f3433d228e475e322af16157ea"
     },
     {
-      "path": "train_stage1_parkour.py",
+      "path": "freerun/training/stage1.py",
       "source_sha256": "7acc04b2dec120bbc184f3965a4a2f9567f2e0af12786e3a67928e3cb365e2ba"
     },
     {
-      "path": "train_stage2_parkour.py",
-      "source_sha256": "d8b6c5614e7e77ee618b6f2f00c632c82e3148fed2cf1281e12b43e7e7c13b72"
-    },
-    {
-      "path": "train_stage3_parkour.py",
-      "source_sha256": "42d5f391b87bf1dbcdb9effbaf5cc59909924dc1a80f995a2282fd1628654f95"
-    },
-    {
-      "path": "train_stage0_ref_magpie.py",
+      "path": "freerun/training/teacher.py",
       "source_sha256": "553802f0dad2ab0ab654b66fcd2ee5e03195eccf5a79de6ef455568708a13a3d"
     },
     {
-      "path": "train_stage2_ref_magpie.py",
+      "path": "freerun/training/stage2.py",
       "source_sha256": "5b0cf596320e140d36a999000f406d19e8bdb0c2d75132e86a22e5bfad559702"
     },
     {
-      "path": "train_stage3_ref_magpie.py",
+      "path": "freerun/training/stage3.py",
       "source_sha256": "883c1d25d2d396146ab38e6b7cb1a6fa766a43a1a515e5594b03b42b5f86ae7a"
     },
     {

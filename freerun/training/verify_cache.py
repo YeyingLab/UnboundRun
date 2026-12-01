@@ -6,8 +6,8 @@ from pathlib import Path
 
 import torch
 
-from precompute_wan_magpie import atomic_save, identity
-from wancond.magpie_data import WanCondData, cache_splits
+from wancond.cache_io import atomic_save, identity
+from wancond.cached_dataset import WanCondData, cache_splits
 from wancond.parkour_data import (DATASET, REFERENCE_TYPE, DEFAULT_PARKOUR, cache_entry,
                                  load_rows, validate_cached_clip)
 from wancond.paths import DEFAULT_CHECKPOINT, check_checkpoint

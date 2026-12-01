@@ -8,7 +8,7 @@ Examples:
 - “Keep the action order and reduce the second gap to 2 meters.”
 - “Add a short recovery run after each obstacle.”
 
-Create a separate environment with a suitable CUDA PyTorch wheel, then install `requirements-agent.txt`. Download Qwen3-VL-8B-Instruct separately and set `PARKOUR_AGENT_MODEL_PATH` and its GPU selection in `.env`.
+Create a separate environment with a suitable CUDA PyTorch wheel, then install `requirements/agent.txt`. Download Qwen3-VL-8B-Instruct separately and set `PARKOUR_AGENT_MODEL_PATH` and its GPU selection in `.env`.
 
 ```bash
 python scripts/serve.py --agent

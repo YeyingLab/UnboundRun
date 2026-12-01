@@ -13,8 +13,8 @@ from wancond.parkour_training import build_plan, choose_freest_gpus, check_train
 class ParkourTraining(unittest.TestCase):
     def test_stage3_small_dataset_has_batches_on_all_four_ranks(self):
         from accelerate.data_loader import BatchSamplerShard
-        from train_stage3_ref_magpie import training_loader
-        loader = training_loader([0, 1], batch_size=1, num_workers=0, keep_partial=True)
+        from freerun.training.stage3 import training_loader
+        loader = training_loader([0, 1], batch_size=1, num_workers=0)
         for rank in range(4):
             batches = list(BatchSamplerShard(loader.batch_sampler, num_processes=4, process_index=rank,
                                             split_batches=False, even_batches=True))
@@ -58,7 +58,7 @@ class ParkourTraining(unittest.TestCase):
             for stage in (2, 3):
                 output = root / f'stage{stage}'
                 steps = 1 if stage == 2 else 2
-                command = [sys.executable, str(project / f'train_stage{stage}_parkour.py'),
+                command = [sys.executable, '-m', f'freerun.training.stage{stage}',
                            '--data', str(cache), '--out', str(output), '--dry_run', '--max_steps', str(steps),
                            '--warmup', '1', '--save_every', str(steps), '--student_save_every', str(steps),
                            '--num_workers', '0', '--log_every', '1']

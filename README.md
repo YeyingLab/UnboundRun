@@ -62,7 +62,7 @@ For neural play, download the weights below, start `python scripts/serve.py`, an
 ### Generate a video offline
 
 ```bash
-python -m pip install -r requirements-data.txt
+python -m pip install -r requirements/data.txt
 hf download dxy214/UnboundRun stage3/dit_step500.safetensors shared/text_table.pt \
   SHA256SUMS --local-dir models/parkour-release
 hf download Wan-AI/Wan2.2-TI2V-5B Wan2.2_VAE.pth \
@@ -86,14 +86,14 @@ Download the final two-step checkpoint and fixed text table from the [UnboundRun
 | [`Wan2.2_VAE.pth`](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/blob/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/Wan2.2_VAE.pth) | Shared causal Wan VAE (official Wan repository) |
 | `shared/text_table.pt` | Embeddings for the fixed scene prompt |
 
-See the [model card](MODEL_CARD.md) for sampling and training details.
+See the [model card](docs/MODEL_CARD.md) for sampling and training details.
 
 ## Data
 
 [GameCrafter-Parkour-v3](https://huggingface.co/datasets/teawhite/GameCrafter-Parkour-v3) is the five-hour training and validation subset used in the paper. It contains 60 runs across 10 rooftop scenes, with synchronized whitebox and Unreal RGB frames, semantic labels, and camera and motion metadata.
 
 ```bash
-python -m pip install -r requirements-data.txt
+python -m pip install -r requirements/data.txt
 python scripts/download_data.py --repo-id teawhite/GameCrafter-Parkour-v3 \
   --out data/GameCrafter-Parkour-v3
 ```
@@ -106,24 +106,28 @@ Training starts from the official Wan2.2-TI2V-5B checkpoint and uses paired whit
 
 | Stage | Entry point |
 |---|---|
-| 0 · Whitebox adaptation | `train_stage0_parkour.py` |
-| 1 · Causal teacher | `train_stage1_parkour.py` |
-| 2 · Consistency distillation | `train_stage2_parkour.py` |
-| 3 · Self-forcing DMD | `train_stage3_parkour.py` |
+| 0 · Whitebox adaptation | `python -m freerun.training.stage0` |
+| 1 · Causal teacher | `python -m freerun.training.stage1` |
+| 2 · Consistency distillation | `python -m freerun.training.stage2` |
+| 3 · Self-forcing DMD | `python -m freerun.training.stage3` |
 
 ## Repository structure
 
 ```text
 freerun/                 Memory, geometry, EGL, and video interfaces
+freerun/training/        Dataset preparation, latent caching, and four training stages
 parkour_demo/            Browser app, course agent, and streaming renderer
 gamemaster/, wancond/    Diffusion transformer and conditioning
 wanvendor/               Wan VAE, text encoder, and tokenizer
 stage2_cd/, stage3_dmd/   Consistency and distribution matching distillation
 third_party/parkour/     Procedural world, dynamics, and whitebox rendering
 data_pipeline/           Episode generation, Unreal capture, and paired-data export
-scripts/, configs/       Inference, serving, training, and deployment presets
+scripts/                 Inference, serving, and training launchers
+configs/                 Training and deployment presets
+requirements/            Dependencies for optional components
 examples/rooftop/        Whitebox video, style frame, and geometry sample
 docs/                    Setup and usage guides
+release/                 Source manifests, checksums, and validation record
 ```
 
 ## Citation
@@ -132,7 +136,7 @@ Software citation metadata is in [CITATION.cff](CITATION.cff).
 
 ## Acknowledgements
 
-We build on [Wan2.2](https://github.com/Wan-Video/Wan2.2), Causal Forcing++, and causal and self-forcing video generation. Three.js powers the browser's structural preview. Component sources and notices are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+We build on [Wan2.2](https://github.com/Wan-Video/Wan2.2), Causal Forcing++, and causal and self-forcing video generation. Three.js powers the browser's structural preview. Component sources and notices are documented in [Third-party notices](docs/THIRD_PARTY_NOTICES.md).
 
 ## License
 

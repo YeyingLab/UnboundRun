@@ -2,7 +2,7 @@
 
 Training consumes paired whitebox/RGB clips and their initial RGB frame. Logged actions, semantics and later RGB frames are not additional appearance conditions.
 
-Install `requirements-training.txt`. Obtain the official Wan2.2-TI2V-5B assets separately: the diffusion checkpoint shards/index, `Wan2.2_VAE.pth`, UMT5 weights and tokenizer. Set `WAN_CHECKPOINT` to that directory. Obtain paired TAR data in the format described in [DATA_FORMAT.md](DATA_FORMAT.md).
+Install `requirements/training.txt`. Obtain the official Wan2.2-TI2V-5B assets separately: the diffusion checkpoint shards/index, `Wan2.2_VAE.pth`, UMT5 weights and tokenizer. Set `WAN_CHECKPOINT` to that directory. Obtain paired TAR data in the format described in [DATA_FORMAT.md](DATA_FORMAT.md).
 
 ```bash
 export PARKOUR_DATA=/path/to/GameCrafter-Parkour-v3
@@ -37,4 +37,4 @@ Individual stages can be launched with `bash scripts/run_parkour.sh train0` thro
 
 For a lightweight software check, the Parkour entry points accept `--dry_run`, which uses a tiny transformer. This tests code paths, not training quality. Validation utilities retained internally serve training and input contracts; paper benchmarks and ablations are not included.
 
-`train_stage*_ref_magpie.py` and some shared data modules retain historical names for import compatibility. The supported public training wrappers are `train_stage0_parkour.py` through `train_stage3_parkour.py`.
+Run an individual stage as `python -m freerun.training.stage0` through `python -m freerun.training.stage3`. Data preparation, latent precomputation, and cache verification are in `freerun.training.prepare_data`, `freerun.training.precompute`, and `freerun.training.verify_cache`. The launcher selects the FSDP presets in [configs/training](../configs/training).

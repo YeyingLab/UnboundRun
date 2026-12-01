@@ -15,7 +15,7 @@ The interface retains its original Chinese labels. Main labels: 自动演示 = a
 
 ## Three-GPU configuration
 
-Copy `configs/three_gpu.env.example` to `.env`. Its CUDA-visible order is DiT / condition encoder / RGB decoder. The template selects `cached` memory and native 832×480 output. Install `requirements-memory.txt`. EGL selection is independent of CUDA remapping; discover indices using `python -m freerun.egl`.
+Copy `configs/three_gpu.env.example` to `.env`. Its CUDA-visible order is DiT / condition encoder / RGB decoder. The template selects `cached` memory and native 832×480 output. Install `requirements/memory.txt`. EGL selection is independent of CUDA remapping; discover indices using `python -m freerun.egl`.
 
 Geometry is rendered at half output resolution rather than downsampled from the color buffers. DiT histories, graph inputs and style-reference pointers are reset between sessions. The active history is bounded, but full memory storage grows; see [MEMORY.md](MEMORY.md).
 
@@ -31,7 +31,7 @@ EGL runs in an owned child process. `PARKOUR_EGL_TIMEOUT=30` limits a render wai
 
 ## Optional workers
 
-An uploaded style image avoids any image-generation dependency. To generate one locally, create a separate environment using `requirements-image.txt`, set `QWEN_MODEL_PATH`, and run `python scripts/serve.py --qwen`. This worker listens locally on port 17861.
+An uploaded style image avoids any image-generation dependency. To generate one locally, create a separate environment using `requirements/image.txt`, set `QWEN_MODEL_PATH`, and run `python scripts/serve.py --qwen`. This worker listens locally on port 17861.
 
 For the course agent, follow [AGENT.md](AGENT.md). Its local worker uses port 17862. Do not load auxiliary models onto a device without sufficient available memory.
 

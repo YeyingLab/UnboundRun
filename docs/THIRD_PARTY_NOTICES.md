@@ -15,4 +15,4 @@ The code license does not relicense external Wan/Qwen model weights or downloade
 
 Upstream implementation references include [Wan2.2](https://github.com/Wan-Video/Wan2.2) and [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio). References to Incantation in the shared transformer header describe its design provenance; the historical upstream repository is not vendored here.
 
-`docs/SOURCE_MANIFEST.json` records original file hashes before portability changes. The release file manifest records the packaged files. Neither contains local credentials or private machine paths.
+[Source provenance](../release/source-manifest.json) records original file hashes under their current paths. The [file manifest](../release/file-manifest.json) records the packaged files. Neither contains local credentials or private machine paths.

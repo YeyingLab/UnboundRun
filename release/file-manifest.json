@@ -1,5 +1,5 @@
 {
-  "description": "Source payload; this manifest and SHA256SUMS are excluded to avoid self-reference.",
+  "description": "Source payload. Generated checksums and this manifest are excluded to avoid self-reference.",
   "files": [
     {
       "path": ".env.example",
@@ -27,54 +27,19 @@
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
     },
     {
-      "path": "MODEL_CARD.md",
-      "bytes": 2203,
-      "sha256": "0a3b635455ef46092ad6b9b0a4a3cc1883e9f7accadefc6766ae79a78371edc0"
-    },
-    {
       "path": "NOTICE",
-      "bytes": 581,
-      "sha256": "ed9149a4b580590dd5004d0a651fe12ac458d7d3164d74d0770d8d751c4bfe53"
+      "bytes": 586,
+      "sha256": "971052203dd37acb8113674a91690a32b25aad4926490616569e0abbcd065a2a"
     },
     {
       "path": "README.md",
-      "bytes": 7446,
-      "sha256": "9cbe9d045437d7e07312f73d8212e2d64c73a49ba99b860621ed981c87eba896"
-    },
-    {
-      "path": "RELEASE.md",
-      "bytes": 1761,
-      "sha256": "2a22bbb46e23d756586e12ab716348ce62cda31284fa2849cd389ec9fb697cb6"
-    },
-    {
-      "path": "RELEASE_VALIDATION.json",
-      "bytes": 7956,
-      "sha256": "cf3fd32d0e85aed0a249d859bcbf207d408fea0633a504bd26c786b42811acfd"
-    },
-    {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 2291,
-      "sha256": "97a7147670a8fe405322785095326307af4bfaa35d09b78338aa3039c7c0b517"
+      "bytes": 7765,
+      "sha256": "85ba2df8bf8c11059982e4c2524478181a45f67c2a4cc9555d785db7273aede0"
     },
     {
       "path": "assets/readme/teaser.gif",
       "bytes": 1228008,
       "sha256": "e9f50f6cc04857cf45f6908bae3c5a554d43958b9edacef0c2aba078b90087e4"
-    },
-    {
-      "path": "common/accelerate_fsdp.yaml",
-      "bytes": 1632,
-      "sha256": "5dda0d928582061936cdf512527620b546a40660119e80e0ed89e12c6a987e42"
-    },
-    {
-      "path": "common/accelerate_fsdp4.yaml",
-      "bytes": 1583,
-      "sha256": "02f20355599414203682b5232684045ec923da777875a815cbe98ecfd5190cc0"
-    },
-    {
-      "path": "common/accelerate_fsdp_dmd.yaml",
-      "bytes": 1247,
-      "sha256": "98f5103fe8f60bfafb0fbd40736ff9e13734e4a7253fb54d323d2a579aa4307d"
     },
     {
       "path": "configs/single_gpu.env.example",
@@ -85,6 +50,21 @@
       "path": "configs/three_gpu.env.example",
       "bytes": 1662,
       "sha256": "f6b41104cb927384c8b2669f11512088b760b61d291eaba0b5f7471bcf7fd5f0"
+    },
+    {
+      "path": "configs/training/accelerate_fsdp.yaml",
+      "bytes": 1632,
+      "sha256": "5dda0d928582061936cdf512527620b546a40660119e80e0ed89e12c6a987e42"
+    },
+    {
+      "path": "configs/training/accelerate_fsdp4.yaml",
+      "bytes": 1583,
+      "sha256": "02f20355599414203682b5232684045ec923da777875a815cbe98ecfd5190cc0"
+    },
+    {
+      "path": "configs/training/accelerate_fsdp_dmd.yaml",
+      "bytes": 1247,
+      "sha256": "98f5103fe8f60bfafb0fbd40736ff9e13734e4a7253fb54d323d2a579aa4307d"
     },
     {
       "path": "configs/weights_manifest.json",
@@ -204,12 +184,12 @@
     {
       "path": "docs/AGENT.md",
       "bytes": 1905,
-      "sha256": "f3766b61d1977bdc7fdb048bed94f2028ce7f1abc078430b84cf0d5a24c4cb8a"
+      "sha256": "9186ccc56729df5c1ce3423d73d139894f361064d46d64b7c72a8cb341c270b8"
     },
     {
       "path": "docs/DATA_FORMAT.md",
       "bytes": 2797,
-      "sha256": "72063c4692246c1160334bc8af2271cf7e62dc5f3fb70cf2a739c7e9537125dc"
+      "sha256": "00baa40345942fa19bd4a7f4cddf91a4ab348f44bb466a3735ee26599ac19df9"
     },
     {
       "path": "docs/DATA_PIPELINE.md",
@@ -219,7 +199,7 @@
     {
       "path": "docs/DEPLOYMENT.md",
       "bytes": 4382,
-      "sha256": "26c948fa29c1137bd32923cc827e8c3df206124e024017e8e6fbdd70064cfd90"
+      "sha256": "5f299985d9dc98ec9b72a0fdf658a033d029ccb841a335f700bdd6e10ee67dc9"
     },
     {
       "path": "docs/INFERENCE.md",
@@ -232,19 +212,29 @@
       "sha256": "1b2a76783d864e662e5d158315debe2490b047115121c53148cb4d4d05981b96"
     },
     {
-      "path": "docs/SOURCE_MANIFEST.json",
-      "bytes": 17144,
-      "sha256": "43f1439c6a7af5262ddd6bef1db75d3e797c4d30595411a22dbce122eca4cac8"
+      "path": "docs/MODEL_CARD.md",
+      "bytes": 2206,
+      "sha256": "8df0c91ebeda0793ede407f2be0f9b119caaa93efb6209c62971f7b73668769f"
+    },
+    {
+      "path": "docs/RELEASE.md",
+      "bytes": 720,
+      "sha256": "f0da756f1ed76eef3eaccda303d61657848a96366c1c405affe85cef7fa8605a"
+    },
+    {
+      "path": "docs/THIRD_PARTY_NOTICES.md",
+      "bytes": 2340,
+      "sha256": "1546db9c2f9ac07b38bebb537485ef43f6a6ae39c493c3bf9028a26a2db2ccb4"
     },
     {
       "path": "docs/TRAINING.md",
-      "bytes": 2647,
-      "sha256": "ba8a2e500a5e4ac0d406bf1f2211d61020397bd8e54a916d29d475009d380f01"
+      "bytes": 2797,
+      "sha256": "fd541f0657c8bb5aa181d5eec6595074b418d520991c1b83a1b17ad636ad4c77"
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 2332,
-      "sha256": "9b854516b6cc20397aaa4a93be65df72dcf4e67d862c1b0ee823a763dd87b070"
+      "bytes": 2449,
+      "sha256": "28f26193af31eac507f0c5fbad0def760ac3d4dc035278e2c8298576559bfbed"
     },
     {
       "path": "examples/rooftop/example.json",
@@ -300,6 +290,51 @@
       "path": "freerun/render_worker.py",
       "bytes": 6511,
       "sha256": "bb6e07b2967da4fe51d7b777a40d656f2b00ff0b4c33b1dd5b881f58abae0576"
+    },
+    {
+      "path": "freerun/training/__init__.py",
+      "bytes": 54,
+      "sha256": "21534590a1de8ab68350dfe02b1f391d9559dd7fdbe0522e84e433f6b6d7314f"
+    },
+    {
+      "path": "freerun/training/precompute.py",
+      "bytes": 5863,
+      "sha256": "23ab1d06d54988763143429c1cad252b3f6efcc09c3bcf0e9fba6eb62123cfb5"
+    },
+    {
+      "path": "freerun/training/prepare_data.py",
+      "bytes": 902,
+      "sha256": "879e0b5073fac2926723b61be4e9762f91e54363112b4ce060396e53b8ae2093"
+    },
+    {
+      "path": "freerun/training/stage0.py",
+      "bytes": 158,
+      "sha256": "9142575caf7440f094b8a9634ba3d587b1496df688b5c40611fd9184f8846dec"
+    },
+    {
+      "path": "freerun/training/stage1.py",
+      "bytes": 154,
+      "sha256": "1fc3dcd057daa7ada8d8ed0f2893a8392bd9d0497713794c7839185b91e4e647"
+    },
+    {
+      "path": "freerun/training/stage2.py",
+      "bytes": 11724,
+      "sha256": "167148bd81c5244d303760d57abbcc64aa3c2a752b2932ee9d571f8c5835e8ab"
+    },
+    {
+      "path": "freerun/training/stage3.py",
+      "bytes": 13803,
+      "sha256": "c523474d5d3d00b33a920c5f89aa0587606ca455ab752e22da0c4290a0b622b8"
+    },
+    {
+      "path": "freerun/training/teacher.py",
+      "bytes": 11538,
+      "sha256": "fcdd4cdfb8b582e755ddd302d7c99c38cd759eac41d106c77767e08b65f90353"
+    },
+    {
+      "path": "freerun/training/verify_cache.py",
+      "bytes": 3734,
+      "sha256": "3c143eccf80039bf2a60f1131676dbcc494dc9ffc2d5702dc795e6ebe2f18430"
     },
     {
       "path": "freerun/video.py",
@@ -527,59 +562,59 @@
       "sha256": "f6349bb2d197f79dd1638faa85e802f548a486e693ad56c72cb9ad53159b0869"
     },
     {
-      "path": "precompute_wan_magpie.py",
-      "bytes": 12014,
-      "sha256": "72655e708a0ac5f519bc9ea08b63d5f75e518ba82ac2c1b72a50c4ba31241ffe"
-    },
-    {
-      "path": "precompute_wan_parkour.py",
-      "bytes": 5868,
-      "sha256": "b29c8fc219982fdc3d0b5d6c4002625a65e4c9c9060afef69ac010547c55453a"
-    },
-    {
-      "path": "prepare_parkour.py",
-      "bytes": 902,
-      "sha256": "879e0b5073fac2926723b61be4e9762f91e54363112b4ce060396e53b8ae2093"
-    },
-    {
       "path": "pyproject.toml",
-      "bytes": 1337,
-      "sha256": "81cd5575708d9518291d5faab707478882a5b3c051d9d1befb454a433ebd0aed"
+      "bytes": 1024,
+      "sha256": "784344ac71c6851321d1ad47b94132addd29e7edba988fa38ae903e88a1fb692"
     },
     {
-      "path": "requirements-agent.txt",
-      "bytes": 145,
-      "sha256": "408f1dba4a6181d6ad26882742c6ac74883c721c756f70f1c64d1e94410c8b0f"
+      "path": "release/source-manifest.json",
+      "bytes": 16927,
+      "sha256": "7803cfe92748c5df2e737a154494a93f3389745e50d031b119d5f388e2bc112b"
     },
     {
-      "path": "requirements-data.txt",
+      "path": "release/validation.json",
+      "bytes": 7956,
+      "sha256": "cf3fd32d0e85aed0a249d859bcbf207d408fea0633a504bd26c786b42811acfd"
+    },
+    {
+      "path": "requirements/agent.txt",
+      "bytes": 148,
+      "sha256": "e4a3c5b58a4e10ae5129451c40f0f817b45164a1737647bcd1e6c73410355354"
+    },
+    {
+      "path": "requirements/data.txt",
       "bytes": 71,
       "sha256": "79eab742ec6331d4d74392302b5b3f5b8d6bc3f5a5643ad9285bd6d9107ba3ff"
     },
     {
-      "path": "requirements-dev.txt",
-      "bytes": 107,
-      "sha256": "eac1024bf627c778394d7e0719ed5935aaab094f538aa86aa0fec9cd397c937f"
+      "path": "requirements/dev.txt",
+      "bytes": 94,
+      "sha256": "0f8bc514f67a829049516ef89dc2792cb7b1e38ba27a950fa4af0b973ca1ed37"
     },
     {
-      "path": "requirements-image.txt",
-      "bytes": 360,
-      "sha256": "e555df01a18d8a18c08886e28f96d183bd9a34b52ae2ca4e6bc10148d807bdcc"
+      "path": "requirements/image.txt",
+      "bytes": 363,
+      "sha256": "78c2c3567070163c551fe12dc899d7bc15584df33153d501c0b3152441fbd033"
     },
     {
-      "path": "requirements-memory.txt",
-      "bytes": 110,
-      "sha256": "b76c193f136bd74ebd03f60f04c3d6a09a08ebc2ac103efb9eba4bafb44a1524"
+      "path": "requirements/memory.txt",
+      "bytes": 113,
+      "sha256": "f215ab15656ba7898493d410c3379080643a4c8c63727ae210cc1159835fe5ba"
     },
     {
-      "path": "requirements-modelscope.txt",
+      "path": "requirements/modelscope.txt",
       "bytes": 69,
       "sha256": "ea66783a6c2be0d2f0f7ae8ee78cbc15dcefafbc05b6c0ffcbeff1ced40ef503"
     },
     {
-      "path": "requirements-training.txt",
-      "bytes": 104,
-      "sha256": "d7c299c0fd90c40b1e7d44fc8b0f40865c4153760e48f57daef6b0f800f499b3"
+      "path": "requirements/training.txt",
+      "bytes": 107,
+      "sha256": "2ebf70ed1ab36c0efa9f2e426655b6b63f73821d7d233fc5ec8ee2c248fec349"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 24,
+      "sha256": "5461493b272d8de1bb6f7408600b5fa93ddd97fdaddb8a6516713cf9bd8b4473"
     },
     {
       "path": "requirements.txt",
@@ -618,18 +653,18 @@
     },
     {
       "path": "scripts/parkour_pipeline.py",
-      "bytes": 10480,
-      "sha256": "6fdcad92659a4419e8b277871c54b30eb93ce7cd2560e12631d67797edf081c5"
+      "bytes": 10475,
+      "sha256": "0c22f2bf2beacc57fc9da4c3c34abe225432ab06b99787a769832e8b56a75cc7"
     },
     {
       "path": "scripts/prepare_demo_text.py",
-      "bytes": 1076,
-      "sha256": "f02ab671be38a3f7601280a78a0a8fce8559ec0fd1b70e287a7ecd023486c94a"
+      "bytes": 1071,
+      "sha256": "394cde5664bf4b103d4f259efc55f26c83cf91c17939269ec0ec582f0690eb9e"
     },
     {
       "path": "scripts/run_parkour.sh",
-      "bytes": 3193,
-      "sha256": "6ac08e5766459f195912e2733939778fdeae26b585db3688169e1c52b492b283"
+      "bytes": 3202,
+      "sha256": "169482ed6b8785bf27868d5a4d1736ffccb0ae603f23f34e9b35bbe99e48c70f"
     },
     {
       "path": "scripts/serve.py",
@@ -643,8 +678,8 @@
     },
     {
       "path": "stage2_cd/cd_gm.py",
-      "bytes": 6267,
-      "sha256": "8ae95c708253865a70ef82ace4159b8b3fd2a27713dc1d008e3348181677a9b9"
+      "bytes": 6284,
+      "sha256": "114534893b8eb8ca1b209c53e25693e29d7bcae0518818073fe944ab7b5eee5b"
     },
     {
       "path": "stage3_dmd/__init__.py",
@@ -653,8 +688,8 @@
     },
     {
       "path": "stage3_dmd/dmd_gm.py",
-      "bytes": 18622,
-      "sha256": "7b5b64dac92bd7612e4b321acffadf7657ebfcfc41d760d4ba1fc4b2842037eb"
+      "bytes": 18625,
+      "sha256": "27a371af9b29c828b747173fddfae148bc68602b94d05e916c6e711f27412497"
     },
     {
       "path": "tests/__init__.py",
@@ -673,13 +708,13 @@
     },
     {
       "path": "tests/test_parkour.py",
-      "bytes": 9403,
-      "sha256": "ddbdf7f50d93997e0ed3f236b4f7f517ff33dbce0834d3746b78943bb3c42554"
+      "bytes": 9411,
+      "sha256": "695c5efeaf95db68d2239309e93773ed567fe600779854364482a927e238cae1"
     },
     {
       "path": "tests/test_parkour_training.py",
-      "bytes": 8535,
-      "sha256": "a21d2e1b3b04b9b84ba669f476357dfac53012fd4a8ef49e0c10e2d57c25f93a"
+      "bytes": 8507,
+      "sha256": "d47915bdc06eef15b89cec4638991e9db89ea71ebbf19d03b69e5c8e1b6669b5"
     },
     {
       "path": "tests/test_release_integration.py",
@@ -773,48 +808,8 @@
     },
     {
       "path": "tools/build_release.py",
-      "bytes": 4728,
-      "sha256": "216f6a6343efb1fdc9adee74e6370f82f2bc6703e2263db89b1097c5ebf9824c"
-    },
-    {
-      "path": "train_stage0_parkour.py",
-      "bytes": 195,
-      "sha256": "b255da424eb4e316a3607299c6868ee2fdb383f3433d228e475e322af16157ea"
-    },
-    {
-      "path": "train_stage0_ref_magpie.py",
-      "bytes": 11803,
-      "sha256": "553802f0dad2ab0ab654b66fcd2ee5e03195eccf5a79de6ef455568708a13a3d"
-    },
-    {
-      "path": "train_stage1_parkour.py",
-      "bytes": 191,
-      "sha256": "7acc04b2dec120bbc184f3965a4a2f9567f2e0af12786e3a67928e3cb365e2ba"
-    },
-    {
-      "path": "train_stage2_parkour.py",
-      "bytes": 188,
-      "sha256": "d8b6c5614e7e77ee618b6f2f00c632c82e3148fed2cf1281e12b43e7e7c13b72"
-    },
-    {
-      "path": "train_stage2_ref_magpie.py",
-      "bytes": 11885,
-      "sha256": "5b0cf596320e140d36a999000f406d19e8bdb0c2d75132e86a22e5bfad559702"
-    },
-    {
-      "path": "train_stage3_parkour.py",
-      "bytes": 177,
-      "sha256": "42d5f391b87bf1dbcdb9effbaf5cc59909924dc1a80f995a2282fd1628654f95"
-    },
-    {
-      "path": "train_stage3_ref_magpie.py",
-      "bytes": 14027,
-      "sha256": "883c1d25d2d396146ab38e6b7cb1a6fa766a43a1a515e5594b03b42b5f86ae7a"
-    },
-    {
-      "path": "verify_parkour_cache.py",
-      "bytes": 3736,
-      "sha256": "61ef9d0c3eceff5e08404ce3f40a52dd0247fafadfbbefff6d64f47b5579d6c0"
+      "bytes": 4825,
+      "sha256": "fe68e38792dec8abfe019d84db35067fd1650647e925050ecec0e6f9d7940940"
     },
     {
       "path": "wancond/__init__.py",
@@ -822,19 +817,24 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "wancond/cache_io.py",
+      "bytes": 3146,
+      "sha256": "3d6f2dbed6dbeefc36274542329a107cfb0ff689ea0a53b8ea910ae1346d0871"
+    },
+    {
+      "path": "wancond/cached_dataset.py",
+      "bytes": 3293,
+      "sha256": "254334617426d6cb89dee302f91af97d0bdb7cc024a67a65b51c0608b6dd7361"
+    },
+    {
       "path": "wancond/cond.py",
       "bytes": 2615,
       "sha256": "bb2170233d70724a6fc2ac0c63fe5836ed92f3b213c491f09293df51f9046dd3"
     },
     {
-      "path": "wancond/magpie_data.py",
-      "bytes": 3300,
-      "sha256": "207d7bd244adf5c3dfc23b6820adae2264eaaaf2d578ada7398d82859f4bcb2d"
-    },
-    {
       "path": "wancond/parkour_data.py",
-      "bytes": 10952,
-      "sha256": "c29719643e690a3ccefd556e1bdcfa9797a4f74b406eaa4be67233d34b54facd"
+      "bytes": 10947,
+      "sha256": "caf22a4936a187956aeb0c29b4ed19391c30a1436c055a66dfb0c1621e6941cf"
     },
     {
       "path": "wancond/parkour_training.py",
@@ -843,8 +843,8 @@
     },
     {
       "path": "wancond/paths.py",
-      "bytes": 1207,
-      "sha256": "0625536402be5b712a3ae680da8471620c7115a397257f2fac5b1b2bcf9ca324"
+      "bytes": 1096,
+      "sha256": "082f8f07231c53bd14b2b71ab33eadcb40929a06c65ff3373060aed5bb60bfd5"
     },
     {
       "path": "wancond/ref.py",
