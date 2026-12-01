@@ -8,9 +8,9 @@ The causal student uses two noise levels, 1000 and 250, with re-noising between 
 
 ## Checkpoints
 
-`scripts/download_weights.py` supports Stage 0–3 students and available EMA variants. The default is the final Stage 3 student. Stage 2 defaults to its EMA when selected. Shared assets include the VAE and fixed text table. The downloader validates the upstream manifest rather than silently substituting another checkpoint.
+Use the final Stage 3 student and fixed text table from the [UnboundRun model repository](https://huggingface.co/dxy214/UnboundRun). The byte-identical shared VAE is available from the [official Wan repository](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/blob/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/Wan2.2_VAE.pth). Follow the [Quick start](README.md#quick-start) for download and verification commands.
 
-The configured model host may still require authorization before the publication date. Repository access and public visibility are controlled by its owner. Weight files are not stored in this Git source archive. Upstream model licenses apply independently of the code license.
+Upstream model licenses apply independently of the code license.
 
 ## Training interface
 

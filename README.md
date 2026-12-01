@@ -5,7 +5,7 @@
 **Endless first-person parkour in many art styles.**
 
 [![Project Page](https://img.shields.io/badge/Project-Page-4b8bbe.svg)](https://yeyinglab.github.io/UnboundRun/)
-[![Model Weights](https://img.shields.io/badge/ModelScope-Weights-624aff.svg)](https://modelscope.cn/models/dddb0513/parkour-world-model)
+[![Model Weights](https://img.shields.io/badge/Hugging%20Face-Model%20Weights-ffcc4d.svg)](https://huggingface.co/dxy214/UnboundRun)
 [![Training Data](https://img.shields.io/badge/Hugging%20Face-Training%20Data-ffcc4d.svg)](https://huggingface.co/datasets/teawhite/GameCrafter-Parkour-v3)
 [![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)](LICENSE)
 
@@ -18,7 +18,7 @@ Watch more examples on the <a href="https://yeyinglab.github.io/UnboundRun/">pro
 
 ## News
 
-- **2026-12** Released the inference, browser demo, training, and data preparation code. The training dataset is linked below.
+- **2026-12** Released the inference, browser demo, training, and data preparation code.
 
 ## Overview
 
@@ -62,8 +62,12 @@ For neural play, download the weights below, start `python scripts/serve.py`, an
 ### Generate a video offline
 
 ```bash
-python -m pip install -r requirements-modelscope.txt
-python scripts/download_weights.py
+python -m pip install -r requirements-data.txt
+hf download dxy214/UnboundRun stage3/dit_step500.safetensors shared/text_table.pt \
+  SHA256SUMS --local-dir models/parkour-release
+hf download Wan-AI/Wan2.2-TI2V-5B Wan2.2_VAE.pth \
+  --revision 921dbaf3f1674a56f47e83fb80a34bac8a8f203e --local-dir models/parkour-release/shared
+(cd models/parkour-release && sha256sum -c SHA256SUMS)
 
 python scripts/infer.py --whitebox examples/rooftop/whitebox.mp4 \
   --style examples/rooftop/style.png --geometry examples/rooftop/geometry.npz \
@@ -74,16 +78,15 @@ The rooftop example contains the whitebox video, its initial RGB style reference
 
 ## Model zoo
 
-The checkpoints are on [ModelScope](https://modelscope.cn/models/dddb0513/parkour-world-model). The repository currently requires access. The downloader supports an authorized ModelScope token and verifies file checksums.
+Download the final two-step checkpoint and fixed text table from the [UnboundRun model repository](https://huggingface.co/dxy214/UnboundRun). The VAE comes from the official Wan repository.
 
-| Stage | Training | Checkpoint |
-|---|---|---|
-| 0 | Whitebox-conditioned bidirectional adaptation | `stage0/dit_step10000.safetensors` |
-| 1 | Causal teacher forcing | `stage1/dit_step6000.safetensors` |
-| 2 | Causal consistency distillation | `stage2/ema_step12000.safetensors` |
-| 3 | Self-forcing distribution matching | `stage3/dit_step500.safetensors` |
+| File | Role |
+|---|---|
+| `stage3/dit_step500.safetensors` | Final Stage 3 student |
+| [`Wan2.2_VAE.pth`](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/blob/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/Wan2.2_VAE.pth) | Shared causal Wan VAE (official Wan repository) |
+| `shared/text_table.pt` | Embeddings for the fixed scene prompt |
 
-The default download includes the final Stage 3 student, shared Wan VAE, and fixed text table. See the [model card](MODEL_CARD.md) for details.
+See the [model card](MODEL_CARD.md) for sampling and training details.
 
 ## Data
 

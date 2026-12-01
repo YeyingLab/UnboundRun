@@ -28,8 +28,8 @@
     },
     {
       "path": "MODEL_CARD.md",
-      "bytes": 2334,
-      "sha256": "1e965c502121cb0a755eb2ce90343b95903f1ff9ffb8973c9ac088a0e203f31f"
+      "bytes": 2203,
+      "sha256": "0a3b635455ef46092ad6b9b0a4a3cc1883e9f7accadefc6766ae79a78371edc0"
     },
     {
       "path": "NOTICE",
@@ -38,8 +38,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7328,
-      "sha256": "f8d24985b40dc98ea6abf48188f2ef872c7f77bcb25115d3ccf6d0858a9a9dd7"
+      "bytes": 7446,
+      "sha256": "9cbe9d045437d7e07312f73d8212e2d64c73a49ba99b860621ed981c87eba896"
     },
     {
       "path": "RELEASE.md",
