@@ -1,62 +1,230 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UnboundRun</title>
-<meta name="description" content="UnboundRun: endless parkour in many art styles, rendered live at 40 fps. Coming soon.">
-<meta property="og:title" content="UnboundRun">
-<meta property="og:description" content="Endless parkour in many art styles, rendered live at 40 fps. Coming soon.">
-<meta property="og:image" content="https://yeyinglab.github.io/UnboundRun/assets/img/teaser.gif">
-<meta property="og:url" content="https://yeyinglab.github.io/UnboundRun/">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1424'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='900' font-size='38' text-anchor='middle' fill='%23f5a524'%3EU%3C/text%3E%3C/svg%3E">
-<style>
-@font-face { font-family: "Lato"; font-weight: 400; src: url("assets/fonts/lato-regular.woff") format("woff"); }
-@font-face { font-family: "Lato"; font-weight: 700; src: url("assets/fonts/lato-bold.woff") format("woff"); }
-@font-face { font-family: "Lato"; font-weight: 900; src: url("assets/fonts/lato-black.woff") format("woff"); }
-:root {
-  --night: #0a1424; --night2: #101c30; --nline: #1f2c42; --ntxt: #f4f7fb; --nmute: #9aa7b7;
-  --amber: #f5a524; --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-}
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--night); color: var(--ntxt); font: 400 17px/1.65 "Lato", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
-a { color: inherit; text-decoration: none; }
-img { display: block; max-width: 100%; }
-.hero { position: relative; min-height: 100vh; display: grid; place-items: center; overflow: hidden; }
-.hero .bg { position: absolute; inset: -40px; background: url("assets/img/teaser.gif") center / cover no-repeat; filter: blur(28px) saturate(1.2); opacity: .45; }
-.hero::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 70% at 50% 50%, rgba(10,20,36,.55) 0%, rgba(10,20,36,.85) 100%); }
-.in { position: relative; z-index: 2; text-align: center; padding: 72px 20px 56px; width: 100%; max-width: 1000px; }
-.pill { display: inline-block; font: 700 12px/1 var(--mono); letter-spacing: 2.2px; text-transform: uppercase; color: #cfd8e3;
-        border: 1px solid #33465f; background: rgba(16,28,48,.75); padding: 9px 12px; border-radius: 6px; }
-.pill b { color: var(--amber); }
-h1 { font-weight: 900; font-size: clamp(54px, 10vw, 140px); line-height: .95; margin: 22px 0 10px; letter-spacing: -2px; text-shadow: 0 6px 30px rgba(0,0,0,.5); }
-h2 { font-weight: 700; font-size: clamp(20px, 2.8vw, 34px); line-height: 1.25; margin: 0 0 30px; color: #eef2f7; }
-.shot { margin: 0 auto 32px; max-width: 800px; border-radius: 16px; overflow: hidden; border: 1px solid var(--nline); background: #000; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
-.shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-.btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; border: 1px solid #33465f; background: rgba(16,28,48,.85);
-       color: #fff; font-weight: 700; font-size: 15px; }
-a.btn:hover { border-color: var(--amber); }
-.btn.soon { color: var(--nmute); cursor: default; }
-.btn small { font: 700 10.5px/1 var(--mono); letter-spacing: 1px; text-transform: uppercase; color: var(--amber); }
-.note { color: var(--nmute); margin: 26px 0 0; font-size: 15.5px; }
-footer { position: relative; z-index: 2; text-align: center; padding: 22px 16px 30px; color: var(--nmute); font: 13px/1.5 var(--mono); border-top: 1px solid var(--nline); background: var(--night); }
-footer a:hover { color: #fff; }
-</style>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="UnboundRun generates endless first-person parkour worlds in real time and preserves their appearance with 3D visibility-guided memory.">
+  <title>UnboundRun · Real-Time Endless Parkour Worlds</title>
+  <link rel="icon" href="assets/figures/favicon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/lato-black.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="project.js" defer></script>
 </head>
-<body>
-<header class="hero">
-  <div class="bg" aria-hidden="true"></div>
-  <div class="in">
-    <span class="pill">YeyingLab · <b>Coming soon</b></span>
-    <h1>UnboundRun</h1>
-    <h2>Endless parkour in many art styles, rendered live at 40&nbsp;fps.</h2>
-    <div class="shot"><img src="assets/img/teaser.gif" alt="UnboundRun demo: a runner moving through generated scenes in different art styles"></div>
-    <div class="btns">
-      <span class="btn soon">Paper <small>soon</small></span>
-      <a class="btn" href="https://github.com/YeyingLab/UnboundRun">Code <small>soon</small></a>
-      <span class="btn soon">Model <small>soon</small></span>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="#top" aria-label="UnboundRun home"><span class="brand-mark" aria-hidden="true">U</span>UnboundRun</a>
+      <nav aria-label="Project sections">
+        <a href="#demo">Demos</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#data">Data</a>
+      </nav>
+      <a class="header-code" href="https://github.com/YeyingLab/UnboundRun">GitHub</a>
     </div>
-    <p class="note">The paper, code and models will be released here.</p>
-  </div>
-</header>
-<footer>© 2026 <a href="https://github.com/YeyingLab">YeyingLab</a></footer>
-</body></html>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="project-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">Real-time world generation</p>
+          <h1 id="project-title">Unbound<span>Run</span></h1>
+          <p class="hero-title">Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory</p>
+          <p class="authors">Xiyao Deng<sup>1,2,†</sup>, Zhiyang Deng<sup>1,2,†</sup>,<br class="author-break"> Xingyi Yang<sup>3,*</sup>, Yeying Jin<sup>1,2,*,‡</sup></p>
+          <p class="affiliations"><span><sup>1</sup> Tencent</span><span><sup>2</sup> National University of Singapore</span><span><sup>3</sup> The Hong Kong Polytechnic University</span></p>
+          <div class="hero-actions">
+            <a class="button solid" href="#demo"><span class="play-tick" aria-hidden="true"></span>Explore demos</a>
+            <a class="button dark-outline" href="#overview">Read overview</a>
+          </div>
+        </div>
+        <figure class="hero-film">
+          <div class="hero-video-frame">
+            <video id="hero-video" controls playsinline preload="none" poster="assets/media/film-poster.webp?rev=unboundrun" src="assets/media/unboundrun-project-film.mp4?rev=unboundrun" aria-label="UnboundRun project film showing a visual style showcase, nine parkour moves, and visibility-guided memory"></video>
+            <div class="hero-video-wash" aria-hidden="true"></div>
+            <button class="hero-play" id="hero-play" type="button" aria-label="Play the UnboundRun project film" hidden><span class="play-tick" aria-hidden="true"></span></button>
+            <span class="video-badge">1:05</span>
+          </div>
+          <figcaption class="film-caption"><strong>Project film</strong><span>Style showcase · 9 moves · 3D memory</span></figcaption>
+        </figure>
+      </div>
+      <div class="shell">
+        <dl class="stats" aria-label="Project at a glance">
+          <div><dt>40 <span>FPS</span></dt><dd>End-to-end at 832 × 480</dd></div>
+          <div><dt>90 <span>routes</span></dt><dd>Parkour-Revisit benchmark</dd></div>
+          <div><dt>40 <span>hours</span></dt><dd>Paired whitebox and RGB video</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="overview" class="paper-section" aria-labelledby="overview-heading">
+      <div class="shell">
+        <div class="section-intro intro-split">
+          <div>
+            <p class="eyebrow">Overview</p>
+            <h2 id="overview-heading">Endless routes.<br>Familiar places.</h2>
+          </div>
+          <p>UnboundRun builds an endless first-person parkour course as you play. A procedural engine provides the geometry and motion, while a streaming model renders the course in the style of a single reference frame. When you turn back, 3D visibility-guided memory helps the renderer recover the appearance of the places you have already seen.</p>
+        </div>
+        <div class="pillars">
+          <div><h3>Agent-guided courses</h3><p>Shape upcoming jumps, turns, and obstacles with natural-language requests. The engine checks each extension before adding it to the route.</p></div>
+          <div><h3>Two-step rendering</h3><p>A causal video model converts the whitebox stream into RGB while staying aligned with the engine’s camera and motion.</p></div>
+          <div><h3>Appearance across revisits</h3><p>Engine geometry identifies which remembered surfaces are visible again, so the model can recover their colors and textures.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="demo-section" aria-labelledby="demo-heading">
+      <div class="shell">
+        <div class="section-intro intro-split">
+          <div>
+            <p class="eyebrow">Interactive examples</p>
+            <h2 id="demo-heading">Take the same turn twice.</h2>
+          </div>
+          <p>Choose a route and watch what the renderer sees. Switch views at the same point in the clip to compare the whitebox input, a rolling cache, and the visibility-guided render.</p>
+        </div>
+        <div class="demo-layout">
+          <div class="demo-sidebar">
+            <h3 class="demo-label">Choose a route</h3>
+            <div class="route-options" role="group" aria-label="Parkour route">
+              <button class="route-option" type="button" data-scene="oil" aria-pressed="true">
+                <img src="assets/media/oil-memory.jpg" width="416" height="216" alt="">
+                <span><strong>Oil-painted rooftops</strong><small>Turn and revisit</small></span>
+              </button>
+              <button class="route-option" type="button" data-scene="snow" aria-pressed="false">
+                <img src="assets/media/snow-memory.jpg" width="416" height="216" alt="">
+                <span><strong>Snow-covered rooftops</strong><small>Turn and revisit</small></span>
+              </button>
+            </div>
+            <div class="preview-note">
+              <h3>What to watch for</h3>
+              <p>Look for recognizable surfaces on the return leg, such as the roof edges and nearby walls.</p>
+            </div>
+          </div>
+          <div class="demo-player">
+            <div class="view-options" role="group" aria-label="Rendering view">
+              <button type="button" data-view="whitebox" aria-pressed="false">Whitebox</button>
+              <button type="button" data-view="rolling" aria-pressed="false">Rolling cache</button>
+              <button type="button" data-view="memory" aria-pressed="true">Visibility memory</button>
+            </div>
+            <video id="route-video" controls playsinline preload="metadata" src="assets/media/oil-memory.mp4" poster="assets/media/oil-memory.jpg" aria-label="Oil-painted rooftops, visibility-guided memory view"></video>
+            <div class="demo-player-caption" aria-live="polite">
+              <strong id="route-title">Oil-painted rooftops</strong>
+              <span id="view-description">Visibility-guided memory recalls surfaces that return to view.</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery">
+          <div class="gallery-copy">
+            <p class="eyebrow">Style and motion</p>
+            <h3>One engine, many visual worlds.</h3>
+            <p>The same type of first-person motion can be rendered as oil paint, neon rain, snow, or a sunlit rooftop. The examples use a style frame to guide appearance.</p>
+          </div>
+          <figure class="figure-card gallery-figure">
+            <a href="assets/figures/rendering.webp" aria-label="Open the full-size style comparison">
+              <img src="assets/figures/rendering.webp" width="1540" height="403" alt="Three rows compare parkour rendering methods on impasto, neon rain and golden hour examples. UnboundRun appears in the final column." loading="lazy">
+            </a>
+            <figcaption>Rendering examples from Parkour-Style100.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="method" class="paper-section" aria-labelledby="method-heading">
+      <div class="shell">
+        <div class="section-intro intro-split">
+          <div>
+            <p class="eyebrow">Method</p>
+            <h2 id="method-heading">The engine sets the route. The model renders it.</h2>
+          </div>
+          <p>The engine emits a whitebox stream and exact camera geometry. A two-step causal renderer generates the styled video. Its memory uses surface visibility to retrieve relevant entries and admits only tokens that correspond to surfaces visible in the current view.</p>
+        </div>
+        <figure class="figure-card">
+          <a href="assets/figures/method.webp" aria-label="Open the full-size method figure">
+            <img src="assets/figures/method.webp" width="1540" height="647" alt="The two-step renderer receives whitebox latents and style tokens. A second panel shows surface visibility, historical retrieval and visibility-filtered token access." loading="lazy">
+          </a>
+          <figcaption>Two-step streaming renderer and 3D visibility-guided memory.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="results" class="results-section" aria-labelledby="results-heading">
+      <div class="shell">
+        <div class="section-intro intro-split">
+          <div>
+            <p class="eyebrow">Results</p>
+            <h2 id="results-heading">How well does the world hold together?</h2>
+          </div>
+          <p>On 70 revisiting routes from Parkour-Revisit, visibility-guided memory improves appearance consistency with the renderer and active-history budget held fixed.</p>
+        </div>
+        <div class="results-grid">
+          <div class="score-panel">
+            <h3>Revisit LPIPS</h3>
+            <p>Lower is better</p>
+            <dl class="score-list">
+              <div style="--score:95%"><dt>Rolling cache (FIFO-19)</dt><dd>0.380</dd></div>
+              <div style="--score:82.25%"><dt>Closing the Loop</dt><dd>0.329</dd></div>
+              <div class="score-ours" style="--score:78.5%"><dt>UnboundRun</dt><dd>0.314</dd></div>
+            </dl>
+          </div>
+          <figure class="figure-card">
+            <a href="assets/figures/memory.webp" aria-label="Open the full-size revisit comparison">
+              <img src="assets/figures/memory.webp" width="1540" height="508" alt="Qualitative comparison grid for out-and-back, occluded, and distant-landmark revisits, with initial appearances inset for reference." loading="lazy">
+            </a>
+            <figcaption>Qualitative revisits under a shared renderer.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="data" class="paper-section" aria-labelledby="data-heading">
+      <div class="shell">
+        <div class="section-intro intro-split">
+          <div>
+            <p class="eyebrow">Dataset and benchmark</p>
+            <h2 id="data-heading">One route, two synchronized views.</h2>
+          </div>
+          <p>UnboundRun-Pairs aligns whitebox observations with Unreal-rendered RGB. The full collection spans 40 hours across 40 scenes. Parkour-Revisit uses separately generated routes to measure the consistency of surfaces seen at different times.</p>
+        </div>
+        <figure class="figure-card">
+          <a href="assets/figures/pipeline.webp" aria-label="Open the full-size dataset pipeline">
+            <img src="assets/figures/pipeline.webp" width="1540" height="478" alt="The dataset pipeline generates parkour routes and replays each episode in the whitebox engine and Unreal Engine 5, with matched geometry and motion." loading="lazy">
+          </a>
+          <figcaption>Construction of UnboundRun-Pairs.</figcaption>
+        </figure>
+        <div class="data-actions">
+          <a class="button light-outline" href="https://huggingface.co/datasets/teawhite/GameCrafter-Parkour-v3">Training subset on Hugging Face</a>
+          <a class="button light-outline" href="https://github.com/YeyingLab/UnboundRun">Code and setup</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="citation" class="citation-section" aria-labelledby="citation-heading">
+      <div class="shell citation-grid">
+        <div><p class="eyebrow">Citation</p><h2 id="citation-heading">Cite UnboundRun</h2><p><sup>†</sup> Work done during internships at Tencent, supervised by Yeying Jin.<br><sup>*</sup> Corresponding authors. <sup>‡</sup> Project lead.</p></div>
+        <div class="citation-card">
+          <div class="citation-header"><span>BibTeX</span><button id="copy-citation" type="button" hidden>Copy</button></div>
+          <pre><code id="bibtex">@misc{deng2026unboundrun,
+  title  = {UnboundRun: Real-Time Endless Parkour Worlds
+            with {3D} Visibility-Guided Memory},
+  author = {Deng, Xiyao and Deng, Zhiyang
+            and Yang, Xingyi and Jin, Yeying},
+  year   = {2026},
+  url    = {https://yeyinglab.github.io/UnboundRun/}
+}</code></pre>
+          <div id="copy-status" class="visually-hidden" role="status"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#top" aria-label="UnboundRun, back to top"><span class="brand-mark" aria-hidden="true">U</span>UnboundRun</a>
+      <a href="https://github.com/YeyingLab">YeyingLab</a>
+    </div>
+  </footer>
+</body>
+</html>
