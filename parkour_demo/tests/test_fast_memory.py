@@ -9,7 +9,7 @@ import torch
 class FastMemoryTests(unittest.TestCase):
     def test_memory_assembly_restores_evicted_slots_without_changing_frame_ids(self):
         from types import SimpleNamespace
-        from freerun.kv_cache import HistoryKVCache
+        from unboundrun.kv_cache import HistoryKVCache
         from parkour_demo.backend.fast_memory import FastVisibilityMemory
         memory = FastVisibilityMemory.__new__(FastVisibilityMemory)
         memory.layers, memory.tokens, memory.head_shape = 2, 4, (2, 4)

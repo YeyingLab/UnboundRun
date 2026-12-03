@@ -16,9 +16,9 @@ The reference implementation retains the original thresholds: normal dot product
 
 ## Source map
 
-- `freerun/geometry.py`: camera conventions and buffer validation.
-- `freerun/memory.py`: session lifecycle, public policies and geometry handoff.
-- `freerun/kv_cache.py`: fixed GPU KV slots with lossless CPU history paging.
+- `unboundrun/geometry.py`: camera conventions and buffer validation.
+- `unboundrun/memory.py`: session lifecycle, public policies and geometry handoff.
+- `unboundrun/kv_cache.py`: fixed GPU KV slots with lossless CPU history paging.
 - `parkour_demo/backend/visibility_memory.py`: reference geometry and retrieval.
 - `fast_visibility.py`: fused visibility kernel.
 - `fast_memory.py`: contiguous raw-KV bank and fused gather/store.

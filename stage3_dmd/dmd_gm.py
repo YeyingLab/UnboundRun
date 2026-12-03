@@ -3,7 +3,7 @@
 The causal student uses committed KV history. Frozen teacher and trainable critic
 score full clips with channels-first Wan latents, aligned per-frame text and a clean
 first frame. The loss and rollout preserve whitebox and style-reference conditions.
-Run the Parkour stage with python -m freerun.training.stage3; see docs/TRAINING.md.
+Run the Parkour stage with python -m unboundrun.training.stage3; see docs/TRAINING.md.
 """
 from collections import UserDict
 import os

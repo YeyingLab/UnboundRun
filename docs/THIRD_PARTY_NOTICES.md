@@ -1,6 +1,6 @@
 # Third-party notices and source provenance
 
-Freerun-owned source is Apache-2.0. The project owner has authorized publication of the procedural `pk` generator and the Unreal capture implementation under that license.
+UnboundRun-owned source is Apache-2.0. The project owner has authorized publication of the procedural `pk` generator and the Unreal capture implementation under that license.
 
 | Component | Provenance and terms |
 |---|---|

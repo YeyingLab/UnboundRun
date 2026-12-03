@@ -29,7 +29,7 @@ from .whitebox import render_frames,render_status,close_render_worker
 from .wire import packet as binary_packet
 from .game_result import game_result
 from web_demo.backend.local_image import LocalImage
-from freerun.memory import (policy_name,prepare_session,attach_memory,close_session,
+from unboundrun.memory import (policy_name,prepare_session,attach_memory,close_session,
                             push as memory_push,model_step as memory_model_step,memory_metrics)
 
 WEB = ROOT / 'parkour_demo'

@@ -34,7 +34,7 @@ entries=[]
 for name,color in [('plaster',(.55,.42,.30,1)),('concrete',(.45,.48,.50,1)),
                    ('wood',(.30,.19,.10,1)),('metal',(.30,.34,.38,1)),
                    ('dark_window',(.08,.10,.13,1)),('rock',(.35,.32,.27,1))]:
-    obj=material(root,'M_Freerun_'+name,color)
+    obj=material(root,'M_UnboundRun_'+name,color)
     entries.append({'name':name,'mic':obj.get_path_name(),'source':'generated','tile_cm':200})
 
 folder='/Game/Generated/Data';name='M_Semantic'
@@ -54,4 +54,4 @@ edit.recompile_material(obj);assets.save_loaded_asset(obj)
 output=Path(u.SystemLibrary.get_project_content_directory())/'Generated/Parkour/parkour_materials.json'
 output.parent.mkdir(parents=True,exist_ok=True)
 output.write_text(json.dumps({'style':'generic','materials':entries,'roles':{},'palettes':{}},indent=2))
-u.log(f'Freerun minimal materials ready: {output}')
+u.log(f'UnboundRun minimal materials ready: {output}')

@@ -30,7 +30,7 @@ def main(argv=None):
     from pk.episode import body_for_run,make_episode,to_json
     from pk.motion import rot_matrix
     from parkour_demo.backend.whitebox import WorldRenderer
-    from freerun.video import VideoWriter
+    from unboundrun.video import VideoWriter
     if a.episode:e=json.loads(a.episode.read_text())
     else:
         body=body_for_run(a.seed)

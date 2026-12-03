@@ -15,7 +15,7 @@ The interface retains its original Chinese labels. Main labels: 自动演示 = a
 
 ## Three-GPU configuration
 
-Copy `configs/three_gpu.env.example` to `.env`. Its CUDA-visible order is DiT / condition encoder / RGB decoder. The template selects `cached` memory and native 832×480 output. Install `requirements/memory.txt`. EGL selection is independent of CUDA remapping; discover indices using `python -m freerun.egl`.
+Copy `configs/three_gpu.env.example` to `.env`. Its CUDA-visible order is DiT / condition encoder / RGB decoder. The template selects `cached` memory and native 832×480 output. Install `requirements/memory.txt`. EGL selection is independent of CUDA remapping; discover indices using `python -m unboundrun.egl`.
 
 Geometry is rendered at half output resolution rather than downsampled from the color buffers. DiT histories, graph inputs and style-reference pointers are reset between sessions. The active history is bounded, but full memory storage grows; see [MEMORY.md](MEMORY.md).
 

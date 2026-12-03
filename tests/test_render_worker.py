@@ -5,7 +5,7 @@ import threading
 import time
 import unittest
 
-from freerun.render_worker import RenderWorker, RenderWorkerError
+from unboundrun.render_worker import RenderWorker, RenderWorkerError
 
 
 def fake_renderer(connection, options):

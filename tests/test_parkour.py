@@ -13,8 +13,8 @@ import torch
 from gamemaster.flow_match import FlowMatchScheduler
 from gamemaster.models.gamemaster_dit import GameMasterDiT, tiny_config
 from wancond.cache_io import identity
-from freerun.training.teacher import stage0_loss, stage1_loss
-from freerun.training.verify_cache import verify
+from unboundrun.training.teacher import stage0_loss, stage1_loss
+from unboundrun.training.verify_cache import verify
 from wancond.cond import attach_cond
 from wancond.cached_dataset import collate, WanCondData, cache_splits
 from wancond.parkour_data import (DATASET, REFERENCE_TYPE, FrameReader, cache_entry,

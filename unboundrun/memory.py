@@ -1,6 +1,6 @@
 """Per-session access to the paper's reference and optimized memory adapters."""
 import os
-from freerun.geometry import validate_geometry
+from unboundrun.geometry import validate_geometry
 
 MEMORY_POLICIES = ('fifo19', 'reference', 'fast', 'cached')
 
@@ -13,10 +13,10 @@ def policy_name(value=None):
 
 
 def detach_memory(engine):
-    memory = getattr(engine, '_freerun_memory', None)
+    memory = getattr(engine, '_unboundrun_memory', None)
     if memory is not None:
         memory.detach()
-        engine._freerun_memory = None
+        engine._unboundrun_memory = None
 
 
 def prepare_session(engine):
@@ -34,7 +34,7 @@ def attach_memory(engine, policy=None, *, capacity=None, verify_graph=False):
     """Call immediately after engine.start(), before denoising or graph warmup."""
     policy = policy_name(policy)
     if policy == 'fifo19':
-        engine._freerun_memory = None
+        engine._unboundrun_memory = None
         return None
     if policy in ('fast','cached') and tuple(engine.size)!=(832,480):
         raise ValueError('Optimized memory requires the native 832x480 profile; use reference at other sizes')
@@ -51,12 +51,12 @@ def attach_memory(engine, policy=None, *, capacity=None, verify_graph=False):
     else:
         from parkour_demo.backend.packed_memory import PackedVisibilityMemory
         memory = PackedVisibilityMemory(engine,capacity=capacity,verify_graph=verify_graph,backend='dense')
-    engine._freerun_memory = memory
+    engine._unboundrun_memory = memory
     return memory
 
 
 def set_geometry(engine, geometry):
-    memory = getattr(engine,'_freerun_memory',None)
+    memory = getattr(engine,'_unboundrun_memory',None)
     if memory is not None:
         if geometry is None:
             raise ValueError('Visibility memory requires current engine geometry; image-only streams can use fifo19')
@@ -64,7 +64,7 @@ def set_geometry(engine, geometry):
 
 
 def memory_metrics(engine):
-    memory = getattr(engine,'_freerun_memory',None)
+    memory = getattr(engine,'_unboundrun_memory',None)
     return dict(getattr(memory,'last_metrics',{})) if memory is not None else {}
 
 

@@ -18,7 +18,7 @@ See [the Unreal setup guide](../data_pipeline/unreal/README.md). Install the sup
 ```powershell
 .\data_pipeline\unreal\capture.ps1 `
   -Editor 'C:\UE\Engine\Binaries\Win64\UnrealEditor.exe' `
-  -Project 'C:\FreerunCaptureProject\FreerunCaptureProject.uproject' `
+  -Project 'C:\UnboundRunCaptureProject\UnboundRunCaptureProject.uproject' `
   -Episodes 'C:\capture\episodes' -Output 'C:\capture\raw_run' -Frames 4800
 ```
 

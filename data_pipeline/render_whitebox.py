@@ -12,7 +12,7 @@ if __name__=='__main__':
     parser.add_argument('--software-egl',action='store_true')
     args,remaining=parser.parse_known_args()
     if args.software_egl:
-        from freerun.egl import devices
+        from unboundrun.egl import devices
         matches=[d for d in devices() if d['software']]
         if not matches:raise SystemExit('No Mesa software EGL device is available')
         os.environ['GLCONTEXT_DEVICE_INDEX']=str(matches[0]['index'])

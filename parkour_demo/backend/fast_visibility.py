@@ -10,7 +10,7 @@ import triton.language as tl
 from triton.language.extra.cuda import libdevice
 
 from parkour_demo.backend.visibility_memory import OnlineVisibility
-from freerun.geometry import rotation
+from unboundrun.geometry import rotation
 
 
 @triton.jit

@@ -14,7 +14,7 @@ from .courses import native_episode, ensure_episode, STYLES
 
 # Install moderngl/glcontext using requirements.txt. The training pk renderer is bundled.
 import moderngl
-from freerun.egl import create_context
+from unboundrun.egl import create_context
 from pk.render import WhiteboxRenderer, VS, FS, prim_instances, capsule_instances, view_proj
 from pk.dynamics import dyn_prims_at
 from pk.rig import CAPSULES, JI
@@ -37,7 +37,7 @@ def render_status():
 
 def _remote_render(poses,size,with_geometry,episodes):
     global _worker
-    from freerun.render_worker import RenderWorker,RenderWorkerError
+    from unboundrun.render_worker import RenderWorker,RenderWorkerError
     with _worker_lock:
         if _worker_closed:
             raise RenderWorkerError('EGL worker is closed')

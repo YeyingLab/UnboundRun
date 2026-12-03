@@ -48,7 +48,7 @@ def digest(path):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--out', type=Path, default=ROOT.parent/'Freerun-github.zip')
+    p.add_argument('--out', type=Path, default=ROOT.parent/'UnboundRun-github.zip')
     p.add_argument('--manifest-only', action='store_true',
                    help='Audit and refresh checkout checksums without creating an archive')
     args = p.parse_args()
@@ -85,7 +85,7 @@ def main():
     archive_files = files + [manifest, ROOT / CHECKSUMS]
     with zipfile.ZipFile(args.out, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as z:
         for f in archive_files:
-            z.write(f, arcname='Freerun/'+str(f.relative_to(ROOT)))
+            z.write(f, arcname='UnboundRun/'+str(f.relative_to(ROOT)))
     with zipfile.ZipFile(args.out) as z:
         if z.testzip() is not None:
             raise ValueError('Archive CRC verification failed')

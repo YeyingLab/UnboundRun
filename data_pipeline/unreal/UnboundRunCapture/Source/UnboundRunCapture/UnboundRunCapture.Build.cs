@@ -1,8 +1,8 @@
 using UnrealBuildTool;
 
-public class FreerunCapture : ModuleRules
+public class UnboundRunCapture : ModuleRules
 {
-    public FreerunCapture(ReadOnlyTargetRules Target) : base(Target)
+    public UnboundRunCapture(ReadOnlyTargetRules Target) : base(Target)
     {
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
         PublicDependencyModuleNames.AddRange(new string[] {

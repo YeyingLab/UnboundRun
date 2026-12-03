@@ -16,7 +16,8 @@ from pk.motion import rot_matrix
 raw, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True)
 res = json.load(open(os.path.join(raw, 'capture_result.json')))
-n = res['frames']; epdir = os.environ.get('FREERUN_EPISODES',res['episodes_dir'])
+n = res['frames']
+epdir = os.environ.get('UNBOUNDRUN_EPISODES', os.environ.get('FREERUN_EPISODES', res['episodes_dir']))
 keys = ['w', 'a', 's', 'd', 'jump', 'crouch', 'sprint']
 acts = np.zeros((n, 7), np.uint8); mouse = np.zeros((n, 2), np.float32); eps = np.zeros(n, np.int32); jw = None
 lanes = np.zeros(n, np.float32); coins = np.zeros(n, np.int32); ev_count = collections.Counter()

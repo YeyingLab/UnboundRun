@@ -3,7 +3,7 @@ requires = ["setuptools>=77", "packaging>=24.2", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "freerun-world-model"
+name = "unboundrun-world-model"
 version = "0.1.0"
 description = "Whitebox-conditioned parkour world model with 3D visibility-guided memory"
 readme = "README.md"
@@ -20,7 +20,7 @@ package-dir = {pk = "third_party/parkour/pk"}
 
 [tool.setuptools.packages.find]
 where = [".", "third_party/parkour"]
-include = ["freerun*", "gamemaster*", "wancond*", "wanvendor*", "parkour_demo*", "web_demo*", "stage2_cd*", "stage3_dmd*", "scripts*", "pk"]
+include = ["unboundrun*", "gamemaster*", "wancond*", "wanvendor*", "parkour_demo*", "web_demo*", "stage2_cd*", "stage3_dmd*", "scripts*", "pk"]
 exclude = ["*.tests*", "tests*"]
 
 [tool.setuptools.package-data]

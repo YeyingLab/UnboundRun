@@ -22,7 +22,7 @@ Watch more examples on the <a href="https://yeyinglab.github.io/UnboundRun/">pro
 
 ## Overview
 
-UnboundRun (Freerun in the paper) is an engine-guided world model for first-person parkour. The engine runs the course, character motion, camera, and events such as falling rocks and collapsing floors. A causal renderer built on [Wan2.2-TI2V-5B](https://github.com/Wan-Video/Wan2.2) turns the engine's whitebox observations into RGB video using one style frame.
+UnboundRun is an engine-guided world model for first-person parkour. The engine runs the course, character motion, camera, and events such as falling rocks and collapsing floors. A causal renderer built on [Wan2.2-TI2V-5B](https://github.com/Wan-Video/Wan2.2) turns the engine's whitebox observations into RGB video using one style frame.
 
 ## Highlights
 
@@ -106,16 +106,16 @@ Training starts from the official Wan2.2-TI2V-5B checkpoint and uses paired whit
 
 | Stage | Entry point |
 |---|---|
-| 0 · Whitebox adaptation | `python -m freerun.training.stage0` |
-| 1 · Causal teacher | `python -m freerun.training.stage1` |
-| 2 · Consistency distillation | `python -m freerun.training.stage2` |
-| 3 · Self-forcing DMD | `python -m freerun.training.stage3` |
+| 0 · Whitebox adaptation | `python -m unboundrun.training.stage0` |
+| 1 · Causal teacher | `python -m unboundrun.training.stage1` |
+| 2 · Consistency distillation | `python -m unboundrun.training.stage2` |
+| 3 · Self-forcing DMD | `python -m unboundrun.training.stage3` |
 
 ## Repository structure
 
 ```text
-freerun/                 Memory, geometry, EGL, and video interfaces
-freerun/training/        Dataset preparation, latent caching, and four training stages
+unboundrun/              Memory, geometry, EGL, and video interfaces
+unboundrun/training/     Dataset preparation, latent caching, and four training stages
 parkour_demo/            Browser app, course agent, and streaming renderer
 gamemaster/, wancond/    Diffusion transformer and conditioning
 wanvendor/               Wan VAE, text encoder, and tokenizer

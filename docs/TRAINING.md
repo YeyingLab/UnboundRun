@@ -37,4 +37,4 @@ Individual stages can be launched with `bash scripts/run_parkour.sh train0` thro
 
 For a lightweight software check, the Parkour entry points accept `--dry_run`, which uses a tiny transformer. This tests code paths, not training quality. Validation utilities retained internally serve training and input contracts; paper benchmarks and ablations are not included.
 
-Run an individual stage as `python -m freerun.training.stage0` through `python -m freerun.training.stage3`. Data preparation, latent precomputation, and cache verification are in `freerun.training.prepare_data`, `freerun.training.precompute`, and `freerun.training.verify_cache`. The launcher selects the FSDP presets in [configs/training](../configs/training).
+Run an individual stage as `python -m unboundrun.training.stage0` through `python -m unboundrun.training.stage3`. Data preparation, latent precomputation, and cache verification are in `unboundrun.training.prepare_data`, `unboundrun.training.precompute`, and `unboundrun.training.verify_cache`. The launcher selects the FSDP presets in [configs/training](../configs/training).

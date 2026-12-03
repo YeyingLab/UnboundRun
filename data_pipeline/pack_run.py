@@ -20,7 +20,7 @@ def main():
     a.output.mkdir(parents=True,exist_ok=True)
     script=Path(__file__).resolve().parent/'post/export_pk.py'
     env=os.environ.copy()
-    if a.episodes:env['FREERUN_EPISODES']=str(a.episodes.resolve())
+    if a.episodes:env['UNBOUNDRUN_EPISODES']=str(a.episodes.resolve())
     subprocess.run([sys.executable,str(script),str(a.raw.resolve()),str((a.output/'index').resolve())],check=True,env=env)
     result=json.loads((a.raw/'capture_result.json').read_text())
     count=int(result['frames'])

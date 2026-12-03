@@ -14,7 +14,7 @@ def main(argv=None):
     parser.add_argument('--whitebox',type=Path,required=True)
     parser.add_argument('--style',type=Path,required=True)
     parser.add_argument('--geometry',type=Path,help='NPZ with depth, normals, ids, cams for all input frames')
-    parser.add_argument('--output',type=Path,default=ROOT/'outputs/freerun.mp4')
+    parser.add_argument('--output',type=Path,default=ROOT/'outputs/unboundrun.mp4')
     parser.add_argument('--memory',choices=['fifo19','reference','fast','cached'],default='reference')
     parser.add_argument('--checkpoint',type=Path)
     parser.add_argument('--vae',type=Path)
@@ -38,8 +38,8 @@ def main(argv=None):
         parser.error('Optimized memory currently requires --profile native')
     import numpy as np
     from PIL import Image
-    from freerun.geometry import validate_geometry
-    from freerun.video import video_info,frames,VideoWriter
+    from unboundrun.geometry import validate_geometry
+    from unboundrun.video import video_info,frames,VideoWriter
     size=(832,480) if args.profile=='native' else (448,256)
     geometry=None
     if args.geometry:
@@ -62,7 +62,7 @@ def main(argv=None):
     import torch
     if not torch.cuda.is_available():parser.error('CUDA is required for video generation; --check-inputs is CPU-only')
     from parkour_demo.backend.engine import GraphEngine
-    from freerun.memory import prepare_session,attach_memory,push,close_session
+    from unboundrun.memory import prepare_session,attach_memory,push,close_session
     engine=GraphEngine(args.device)
     reader=frames(args.whitebox,size)
     try:

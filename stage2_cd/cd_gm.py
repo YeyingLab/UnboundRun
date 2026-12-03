@@ -6,7 +6,7 @@ clean first frame and aligned per-frame text. The causal teacher takes one Euler
 step to supervise consistency between the student and its EMA at adjacent noise
 levels. No offline ODE-pair dataset is required.
 
-Run the Parkour stage with python -m freerun.training.stage2. See docs/TRAINING.md
+Run the Parkour stage with python -m unboundrun.training.stage2. See docs/TRAINING.md
 for stage initialization and configs/training/accelerate_fsdp_dmd.yaml for the three-model
 FSDP configuration. Parameter names and the underlying loss are unchanged.
 """

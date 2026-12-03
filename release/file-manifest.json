@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".env.example",
-      "bytes": 1648,
-      "sha256": "c542d7fc496efd3448311025edff557f9a0be7fdb06a01e5709207cf1c69a089"
+      "bytes": 1651,
+      "sha256": "cbde8a504bfeec7141be70f3be45fc70d664e9aecef41860bee7e27225472016"
     },
     {
       "path": ".github/workflows/software-checks.yml",
@@ -18,8 +18,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 252,
-      "sha256": "d44052949b82fc5341490ef9bd0662c4842ae54bdc1358f2c01bcd65de99c58f"
+      "bytes": 261,
+      "sha256": "080dc717b0483c1064742880cd1b84eeef8ddb235f810ac28bd25d9d917d02eb"
     },
     {
       "path": "LICENSE",
@@ -28,13 +28,13 @@
     },
     {
       "path": "NOTICE",
-      "bytes": 586,
-      "sha256": "971052203dd37acb8113674a91690a32b25aad4926490616569e0abbcd065a2a"
+      "bytes": 592,
+      "sha256": "0386faec9790942486fc9688e0a45a55924f5b94697f1f0a4b0660eeb954a4ae"
     },
     {
       "path": "README.md",
-      "bytes": 7765,
-      "sha256": "85ba2df8bf8c11059982e4c2524478181a45f67c2a4cc9555d785db7273aede0"
+      "bytes": 7754,
+      "sha256": "ee6664e14a49d795a00ae9c53214afead656680be55cdc43000175ff2c0792fd"
     },
     {
       "path": "assets/readme/teaser.gif",
@@ -43,13 +43,13 @@
     },
     {
       "path": "configs/single_gpu.env.example",
-      "bytes": 1648,
-      "sha256": "c542d7fc496efd3448311025edff557f9a0be7fdb06a01e5709207cf1c69a089"
+      "bytes": 1651,
+      "sha256": "cbde8a504bfeec7141be70f3be45fc70d664e9aecef41860bee7e27225472016"
     },
     {
       "path": "configs/three_gpu.env.example",
-      "bytes": 1662,
-      "sha256": "f6b41104cb927384c8b2669f11512088b760b61d291eaba0b5f7471bcf7fd5f0"
+      "bytes": 1665,
+      "sha256": "89ed7bc50d53e3f5f927da153abae5dd202a6c1d3428f9cf497150339ba33389"
     },
     {
       "path": "configs/training/accelerate_fsdp.yaml",
@@ -88,13 +88,13 @@
     },
     {
       "path": "data_pipeline/pack_run.py",
-      "bytes": 1796,
-      "sha256": "034045446bb98db9a3c9357ff42376ea609e07cef0c98def5ba9c78ac67b8113"
+      "bytes": 1799,
+      "sha256": "e65d65aa8866952a32a8400cfdc6e64f8606f4711265902f44e3580a4a9d60d0"
     },
     {
       "path": "data_pipeline/post/export_pk.py",
-      "bytes": 7125,
-      "sha256": "24b6dfc1ebb71c4d8005acd9c101828f07854a610b886bcbf5acbf741d82d50d"
+      "bytes": 7164,
+      "sha256": "a3958256670867471632350ad9ba4f9c547264dfe0471f2a99407a782ddb5e14"
     },
     {
       "path": "data_pipeline/post/post_pk3_pool.py",
@@ -103,48 +103,48 @@
     },
     {
       "path": "data_pipeline/render_whitebox.py",
-      "bytes": 884,
-      "sha256": "ce3aab771bdc4cc20e7fb4c8b15e8add6b19bf30acbc7fdb48f0a5ec111e3141"
+      "bytes": 887,
+      "sha256": "ffcd8aa7734eb22cd5d87d868780c15ad7de0ee438428e8daddee4c8ca1c9c53"
     },
     {
-      "path": "data_pipeline/unreal/FreerunCapture/FreerunCapture.uplugin",
-      "bytes": 334,
-      "sha256": "ce26106e0d26183a56507be271497e7fdee777cd2a2847107acd69e6c1ebe2ee"
+      "path": "data_pipeline/unreal/README.md",
+      "bytes": 3207,
+      "sha256": "d17181e057f75bd39b89fd58ac833ce9a1a091aa3adc2c4820391db97fe058a9"
     },
     {
-      "path": "data_pipeline/unreal/FreerunCapture/Source/FreerunCapture/FreerunCapture.Build.cs",
-      "bytes": 473,
-      "sha256": "788aa34b8017379e886910d14c1ae9a87241edf27f319e6af578fbaa3a49078c"
-    },
-    {
-      "path": "data_pipeline/unreal/FreerunCapture/Source/FreerunCapture/Private/FreerunCaptureGameMode.cpp",
-      "bytes": 346,
-      "sha256": "904c7a655a3068f13a436daf9eaf8da9c5488b1748b22a41a54a506fcbc08cc5"
-    },
-    {
-      "path": "data_pipeline/unreal/FreerunCapture/Source/FreerunCapture/Private/FreerunCaptureModule.cpp",
-      "bytes": 88,
-      "sha256": "f252aa91beb7df58e54cfe2707765e908b715c0df2609784cbb1db8c24965743"
-    },
-    {
-      "path": "data_pipeline/unreal/FreerunCapture/Source/FreerunCapture/Private/ParkourCapture.cpp",
+      "path": "data_pipeline/unreal/UnboundRunCapture/Source/UnboundRunCapture/Private/ParkourCapture.cpp",
       "bytes": 65704,
       "sha256": "332721fbb03bd5618f115dbce59b132a6a172d2803e325e5c38b08146c9ea0ea"
     },
     {
-      "path": "data_pipeline/unreal/FreerunCapture/Source/FreerunCapture/Public/FreerunCaptureGameMode.h",
-      "bytes": 279,
-      "sha256": "651e085456427768a0c383d62b5005d8a56f7f8ad5e0326501d19f7a6c974cff"
+      "path": "data_pipeline/unreal/UnboundRunCapture/Source/UnboundRunCapture/Private/UnboundRunCaptureGameMode.cpp",
+      "bytes": 352,
+      "sha256": "93a1f78b61f363ff5ab90b68a86d9c54ee3edff285c6168e16cc2dfda562ebfd"
     },
     {
-      "path": "data_pipeline/unreal/FreerunCapture/Source/FreerunCapture/Public/ParkourCapture.h",
-      "bytes": 6646,
-      "sha256": "694b64f106cdf37da36c66fbe0a6de8d9621b87052f4df3168a9d79a6bcb7d7c"
+      "path": "data_pipeline/unreal/UnboundRunCapture/Source/UnboundRunCapture/Private/UnboundRunCaptureModule.cpp",
+      "bytes": 91,
+      "sha256": "e66fe4c8cdf96e1cfd7a7e17f742f847bd5be1da69ad2457b559c4e805dfd073"
     },
     {
-      "path": "data_pipeline/unreal/README.md",
-      "bytes": 3186,
-      "sha256": "69c3bd74547a67d65a3ddc79d1a2c0567ed5135bac4346c5ef575312f66456c0"
+      "path": "data_pipeline/unreal/UnboundRunCapture/Source/UnboundRunCapture/Public/ParkourCapture.h",
+      "bytes": 6655,
+      "sha256": "1cf4e616d06b4583f66b96ecc27bfcb1e7a55a4e62ccb819e321ac5f3c89255f"
+    },
+    {
+      "path": "data_pipeline/unreal/UnboundRunCapture/Source/UnboundRunCapture/Public/UnboundRunCaptureGameMode.h",
+      "bytes": 288,
+      "sha256": "1f3aa4e64dd3b3ba0ba38c2449d5d87766fe7b7066898d9c2cc23afd205f486a"
+    },
+    {
+      "path": "data_pipeline/unreal/UnboundRunCapture/Source/UnboundRunCapture/UnboundRunCapture.Build.cs",
+      "bytes": 479,
+      "sha256": "dfd4eddff803c36249fc083dc3dd9d39d13a8046422b99fc3e5283f3607da94b"
+    },
+    {
+      "path": "data_pipeline/unreal/UnboundRunCapture/UnboundRunCapture.uplugin",
+      "bytes": 340,
+      "sha256": "8f85e3c5be94f89b1d1e65343d959ea996871e606632c2ef3886f0a203c983e9"
     },
     {
       "path": "data_pipeline/unreal/capture.ps1",
@@ -158,8 +158,8 @@
     },
     {
       "path": "data_pipeline/unreal/materials/bootstrap_materials.py",
-      "bytes": 2769,
-      "sha256": "aafe2497e50e39b9b95593a4c28a512fdbb4d7b023689328dd9e6991b9bea918"
+      "bytes": 2775,
+      "sha256": "fbfc723bb6ae0b1f1ed0213edbbc156392f90cc07bad4c6857b07b9260618f37"
     },
     {
       "path": "data_pipeline/unreal/materials/cc0_textures.json",
@@ -168,8 +168,8 @@
     },
     {
       "path": "data_pipeline/unreal/materials/make_parkour_material_v3.py",
-      "bytes": 22701,
-      "sha256": "66e7bf05d33c77f158bc87bf027506b45265460df6cc0914a10a7ecd9b5d295a"
+      "bytes": 22824,
+      "sha256": "c1d8dd206ac342fd7b3734ded06a4f05446d70fe3f67b30cf6dfee12c801c39e"
     },
     {
       "path": "deploy/parkour.service.example",
@@ -188,18 +188,18 @@
     },
     {
       "path": "docs/DATA_FORMAT.md",
-      "bytes": 2797,
-      "sha256": "00baa40345942fa19bd4a7f4cddf91a4ab348f44bb466a3735ee26599ac19df9"
+      "bytes": 2803,
+      "sha256": "7965a47ada9266594b76d2fe7efbea50f64b81b3aef3c173c874c4f75293b369"
     },
     {
       "path": "docs/DATA_PIPELINE.md",
-      "bytes": 3363,
-      "sha256": "23da1dc6900d35297a5c3f24ef5e72914e4673975e9b978bd08d3f99a5fc0f61"
+      "bytes": 3369,
+      "sha256": "d2e0ddb6b591cfe896babc55ceed3a1fa46227c43fda00d69c83babdf362709f"
     },
     {
       "path": "docs/DEPLOYMENT.md",
-      "bytes": 4382,
-      "sha256": "5f299985d9dc98ec9b72a0fdf658a033d029ccb841a335f700bdd6e10ee67dc9"
+      "bytes": 4385,
+      "sha256": "da89e4b326172cb990aee0573c204766c78b22d538f4defd8cefe79010506fc6"
     },
     {
       "path": "docs/INFERENCE.md",
@@ -208,13 +208,13 @@
     },
     {
       "path": "docs/MEMORY.md",
-      "bytes": 3868,
-      "sha256": "1b2a76783d864e662e5d158315debe2490b047115121c53148cb4d4d05981b96"
+      "bytes": 3877,
+      "sha256": "e7321b99303fa6e17ffa963eef409975827f589b85e6007e977e831061729f97"
     },
     {
       "path": "docs/MODEL_CARD.md",
-      "bytes": 2206,
-      "sha256": "8df0c91ebeda0793ede407f2be0f9b119caaa93efb6209c62971f7b73668769f"
+      "bytes": 2209,
+      "sha256": "f5095469cd7be499573917203cf0811ca61c827fdc910ebe641bbf408da05f3d"
     },
     {
       "path": "docs/RELEASE.md",
@@ -223,18 +223,18 @@
     },
     {
       "path": "docs/THIRD_PARTY_NOTICES.md",
-      "bytes": 2340,
-      "sha256": "1546db9c2f9ac07b38bebb537485ef43f6a6ae39c493c3bf9028a26a2db2ccb4"
+      "bytes": 2343,
+      "sha256": "cd1bfc6df15a809c599e33bb8b23f54ef06e2851de251bc6aaf9cf955f41555c"
     },
     {
       "path": "docs/TRAINING.md",
-      "bytes": 2797,
-      "sha256": "fd541f0657c8bb5aa181d5eec6595074b418d520991c1b83a1b17ad636ad4c77"
+      "bytes": 2812,
+      "sha256": "f0b38ecdd0832444ab7a2a4f72ed003b6b9f91b88d05b094d1014d5aede14f0a"
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 2449,
-      "sha256": "28f26193af31eac507f0c5fbad0def760ac3d4dc035278e2c8298576559bfbed"
+      "bytes": 2452,
+      "sha256": "7b573dc2c1e11c4d98bfad3b025db0531113ede6b06517d82b6352b26600046b"
     },
     {
       "path": "examples/rooftop/example.json",
@@ -260,86 +260,6 @@
       "path": "examples/rooftop/whitebox_first.png",
       "bytes": 35443,
       "sha256": "f74f8b24db07853289e613cf208872d8d8c405b6a677e6cc38a9bb186c6303b6"
-    },
-    {
-      "path": "freerun/__init__.py",
-      "bytes": 98,
-      "sha256": "5343289212c3b1a88e4e68987bae395e936a753857a11cfd629ecbf5b42ff07e"
-    },
-    {
-      "path": "freerun/egl.py",
-      "bytes": 1595,
-      "sha256": "f8bf21c9b66170cd34a997bda8285ef6b5421dc1fd87f146c5d30b2c88fe4ed0"
-    },
-    {
-      "path": "freerun/geometry.py",
-      "bytes": 1687,
-      "sha256": "98ed880559e23917cdfd4a872682666ac80bb3378f319fcb1c69af6e15f9204d"
-    },
-    {
-      "path": "freerun/kv_cache.py",
-      "bytes": 2970,
-      "sha256": "8b46221d14361526063c9d00b050a715de22830b73a23131b9a7be5224483ad8"
-    },
-    {
-      "path": "freerun/memory.py",
-      "bytes": 3210,
-      "sha256": "83ba67e246c6bd73d5b5c2649d8fc87d3bfff9c320ceba1385f81d290dd35bd8"
-    },
-    {
-      "path": "freerun/render_worker.py",
-      "bytes": 6511,
-      "sha256": "bb6e07b2967da4fe51d7b777a40d656f2b00ff0b4c33b1dd5b881f58abae0576"
-    },
-    {
-      "path": "freerun/training/__init__.py",
-      "bytes": 54,
-      "sha256": "21534590a1de8ab68350dfe02b1f391d9559dd7fdbe0522e84e433f6b6d7314f"
-    },
-    {
-      "path": "freerun/training/precompute.py",
-      "bytes": 5863,
-      "sha256": "23ab1d06d54988763143429c1cad252b3f6efcc09c3bcf0e9fba6eb62123cfb5"
-    },
-    {
-      "path": "freerun/training/prepare_data.py",
-      "bytes": 902,
-      "sha256": "879e0b5073fac2926723b61be4e9762f91e54363112b4ce060396e53b8ae2093"
-    },
-    {
-      "path": "freerun/training/stage0.py",
-      "bytes": 158,
-      "sha256": "9142575caf7440f094b8a9634ba3d587b1496df688b5c40611fd9184f8846dec"
-    },
-    {
-      "path": "freerun/training/stage1.py",
-      "bytes": 154,
-      "sha256": "1fc3dcd057daa7ada8d8ed0f2893a8392bd9d0497713794c7839185b91e4e647"
-    },
-    {
-      "path": "freerun/training/stage2.py",
-      "bytes": 11724,
-      "sha256": "167148bd81c5244d303760d57abbcc64aa3c2a752b2932ee9d571f8c5835e8ab"
-    },
-    {
-      "path": "freerun/training/stage3.py",
-      "bytes": 13803,
-      "sha256": "c523474d5d3d00b33a920c5f89aa0587606ca455ab752e22da0c4290a0b622b8"
-    },
-    {
-      "path": "freerun/training/teacher.py",
-      "bytes": 11538,
-      "sha256": "fcdd4cdfb8b582e755ddd302d7c99c38cd759eac41d106c77767e08b65f90353"
-    },
-    {
-      "path": "freerun/training/verify_cache.py",
-      "bytes": 3734,
-      "sha256": "3c143eccf80039bf2a60f1131676dbcc494dc9ffc2d5702dc795e6ebe2f18430"
-    },
-    {
-      "path": "freerun/video.py",
-      "bytes": 2760,
-      "sha256": "3b29bbf1b4fcee3fc64a089d73905231914a2bed4df37f58f524fc7c2f9ed5e4"
     },
     {
       "path": "gamemaster/__init__.py",
@@ -413,8 +333,8 @@
     },
     {
       "path": "parkour_demo/backend/fast_memory.py",
-      "bytes": 8744,
-      "sha256": "97d406c3deae06935d7b5c4c7e4dc475e3e22672b9fb5c235565c572c9ca6f5c"
+      "bytes": 8747,
+      "sha256": "75fb2c1c55b9bf339aaea00fb251d5c17f562a180cc4940c9d248ea34fdebb16"
     },
     {
       "path": "parkour_demo/backend/fast_pipeline.py",
@@ -423,8 +343,8 @@
     },
     {
       "path": "parkour_demo/backend/fast_visibility.py",
-      "bytes": 6621,
-      "sha256": "8106ee4c10a0e3a58b1e3624367af8a818fb050e4e8b21d75120279720b1f1c2"
+      "bytes": 6624,
+      "sha256": "f6e2c920c90665767997f190b1c4cd0641d7208df8e3f72d50a1c3dd7442a026"
     },
     {
       "path": "parkour_demo/backend/game_result.py",
@@ -443,18 +363,18 @@
     },
     {
       "path": "parkour_demo/backend/server.py",
-      "bytes": 32584,
-      "sha256": "b2458e52aeb162945efb49aeb9da0b2f06f5745dddebdd8d81f9e42424029fba"
+      "bytes": 32587,
+      "sha256": "4cd1710a6a4a12b186cc7ccbd450e4cdb67ada44d2bafacf89f18c39ae03c662"
     },
     {
       "path": "parkour_demo/backend/visibility_memory.py",
-      "bytes": 12060,
-      "sha256": "cf58bf8bf6a01504a43d3a9b8841c18586c924f5356a190ea1c47b4522ca1441"
+      "bytes": 12063,
+      "sha256": "c02a84658d868dadc162c1e06d326a6fa7cf5688f87bcc14a2f002bb07a758e4"
     },
     {
       "path": "parkour_demo/backend/whitebox.py",
-      "bytes": 12272,
-      "sha256": "3b98ee2d5a456c92140b14068cba9af23b5ea0a0614a9f8a5f7b7c651ddb7c81"
+      "bytes": 12278,
+      "sha256": "3441442adff99f22b74883315a6117cd16716c175947b5dd5b1a40df73ba8ffe"
     },
     {
       "path": "parkour_demo/backend/wire.py",
@@ -533,8 +453,8 @@
     },
     {
       "path": "parkour_demo/tests/test_fast_memory.py",
-      "bytes": 5254,
-      "sha256": "55b6a9bd05bac9296ad89069278ac35b6a70289b6b61433fed6a17eee98b7cc6"
+      "bytes": 5257,
+      "sha256": "75d383ed12d3b3ff719c3ac7afad60f9e2aa22002aa97b282ab0232cdf49bf3c"
     },
     {
       "path": "parkour_demo/tests/test_game_result.py",
@@ -563,18 +483,18 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 1024,
-      "sha256": "784344ac71c6851321d1ad47b94132addd29e7edba988fa38ae903e88a1fb692"
+      "bytes": 1030,
+      "sha256": "0b478f5a421d7d4a23732c8871269f1bac1f3cd9fe7a1fc15d5c0d1db45879d1"
     },
     {
       "path": "release/source-manifest.json",
-      "bytes": 16927,
-      "sha256": "7803cfe92748c5df2e737a154494a93f3389745e50d031b119d5f388e2bc112b"
+      "bytes": 16951,
+      "sha256": "868913850620fecc1fca250674366f5fb7bf86efb31cb95ae4ee7f32b726924d"
     },
     {
       "path": "release/validation.json",
-      "bytes": 7956,
-      "sha256": "cf3fd32d0e85aed0a249d859bcbf207d408fea0633a504bd26c786b42811acfd"
+      "bytes": 7974,
+      "sha256": "d8f8da00f71a4dd0ab0219e1a989ec5c854ddcb9e7b0e606e2a8529c309538a3"
     },
     {
       "path": "requirements/agent.txt",
@@ -623,8 +543,8 @@
     },
     {
       "path": "scripts/check_install.py",
-      "bytes": 2137,
-      "sha256": "5be256b0af48fbdee622cd5df7d2f331c00f53d44767cc0204a33909c4ec2233"
+      "bytes": 2140,
+      "sha256": "6a14456587c5d98f4026ea70b6a03aa096b4ac4c876e62b5fcd27ece39999835"
     },
     {
       "path": "scripts/download_data.py",
@@ -638,13 +558,13 @@
     },
     {
       "path": "scripts/generate_whitebox.py",
-      "bytes": 3990,
-      "sha256": "577e6bac22abccb5ce2f9ede4582eb455866ebebb664fd89a1c8c77348632953"
+      "bytes": 3993,
+      "sha256": "3dc97b25d9e6d064478857224669b97a910f7ca0bca87f30dd594aee3fe500ce"
     },
     {
       "path": "scripts/infer.py",
-      "bytes": 4864,
-      "sha256": "a28d093f2657d85984cbb6ed834103261155bace5e2e3cac7c0e5e48bee87d85"
+      "bytes": 4876,
+      "sha256": "c34419e209406530faf7fc8eb84b0bd39c880442aa1a892dcc634a085d3fa083"
     },
     {
       "path": "scripts/parkour_pipeline.py",
@@ -658,8 +578,8 @@
     },
     {
       "path": "scripts/run_parkour.sh",
-      "bytes": 3202,
-      "sha256": "169482ed6b8785bf27868d5a4d1736ffccb0ae603f23f34e9b35bbe99e48c70f"
+      "bytes": 3220,
+      "sha256": "db33577f6bc29898e67aa719c833adb3ac7d43b83de1d097dd98ff27844ae813"
     },
     {
       "path": "scripts/serve.py",
@@ -673,8 +593,8 @@
     },
     {
       "path": "stage2_cd/cd_gm.py",
-      "bytes": 6284,
-      "sha256": "114534893b8eb8ca1b209c53e25693e29d7bcae0518818073fe944ab7b5eee5b"
+      "bytes": 6287,
+      "sha256": "dcecade1a55b488c1ffd94f6040e95a9c799bad63f4ba687cfe53b04aefa54eb"
     },
     {
       "path": "stage3_dmd/__init__.py",
@@ -683,8 +603,8 @@
     },
     {
       "path": "stage3_dmd/dmd_gm.py",
-      "bytes": 18625,
-      "sha256": "27a371af9b29c828b747173fddfae148bc68602b94d05e916c6e711f27412497"
+      "bytes": 18628,
+      "sha256": "331fb76482c570ab35118b50002a8424c383596155a8e4c7d4d91e6dc63d25c5"
     },
     {
       "path": "tests/__init__.py",
@@ -693,8 +613,8 @@
     },
     {
       "path": "tests/test_kv_cache.py",
-      "bytes": 3923,
-      "sha256": "5a583d732658732bd8b4c0ea9334139dec407586f01f03e3e9d1f1e7e8ecc25b"
+      "bytes": 3926,
+      "sha256": "c489e82ab59d922071e14292c8195470b7a8c431ffe1754c908f67ea8ae14e62"
     },
     {
       "path": "tests/test_local_image.py",
@@ -703,23 +623,23 @@
     },
     {
       "path": "tests/test_parkour.py",
-      "bytes": 9411,
-      "sha256": "695c5efeaf95db68d2239309e93773ed567fe600779854364482a927e238cae1"
+      "bytes": 9417,
+      "sha256": "4c62c81dae421236c652ef9c62739a140b97d4fa2f45d87325fcc91ca6823aae"
     },
     {
       "path": "tests/test_parkour_training.py",
-      "bytes": 8507,
-      "sha256": "d47915bdc06eef15b89cec4638991e9db89ea71ebbf19d03b69e5c8e1b6669b5"
+      "bytes": 8513,
+      "sha256": "7198a18478b33773b8b07c14dc846105ba708b94ad41af4c58dae5fa6b96dfb1"
     },
     {
       "path": "tests/test_release_integration.py",
-      "bytes": 10241,
-      "sha256": "daf4b7b98a402dfcda487f520cbd50cce1e72aa2ee9ed957b09f49e9977a80de"
+      "bytes": 10271,
+      "sha256": "a9d42f5455d9e1ef43d673eed6c834ee4e6c4a866a279415e8b6f2aa2ab89f62"
     },
     {
       "path": "tests/test_render_worker.py",
-      "bytes": 4426,
-      "sha256": "6fd6bb0ef04da0588eb6cd09238c8de39ee687d6694796e6b00077295321694f"
+      "bytes": 4429,
+      "sha256": "aa13ddaaec1d88f75f899f8eb68f4672ff86a686f827a3b65b8785b97ec9f971"
     },
     {
       "path": "tests/test_streaming.py",
@@ -803,8 +723,88 @@
     },
     {
       "path": "tools/build_release.py",
-      "bytes": 4825,
-      "sha256": "fe68e38792dec8abfe019d84db35067fd1650647e925050ecec0e6f9d7940940"
+      "bytes": 4831,
+      "sha256": "34b2565c2448c405ef0e364df945ffa5bd89024a1b44fa21d2b76b221b5c34a1"
+    },
+    {
+      "path": "unboundrun/__init__.py",
+      "bytes": 101,
+      "sha256": "ee85d5d942f03d6b18b0e2c7800e1c01ce83f13a6e33696e317193f48edcbebf"
+    },
+    {
+      "path": "unboundrun/egl.py",
+      "bytes": 1595,
+      "sha256": "f8bf21c9b66170cd34a997bda8285ef6b5421dc1fd87f146c5d30b2c88fe4ed0"
+    },
+    {
+      "path": "unboundrun/geometry.py",
+      "bytes": 1687,
+      "sha256": "98ed880559e23917cdfd4a872682666ac80bb3378f319fcb1c69af6e15f9204d"
+    },
+    {
+      "path": "unboundrun/kv_cache.py",
+      "bytes": 2970,
+      "sha256": "8b46221d14361526063c9d00b050a715de22830b73a23131b9a7be5224483ad8"
+    },
+    {
+      "path": "unboundrun/memory.py",
+      "bytes": 3231,
+      "sha256": "7a2bfdb08bbfbadb50916d725e3046e63890a19b0f8d8eeb3e16bd6a879d38fa"
+    },
+    {
+      "path": "unboundrun/render_worker.py",
+      "bytes": 6511,
+      "sha256": "bb6e07b2967da4fe51d7b777a40d656f2b00ff0b4c33b1dd5b881f58abae0576"
+    },
+    {
+      "path": "unboundrun/training/__init__.py",
+      "bytes": 54,
+      "sha256": "21534590a1de8ab68350dfe02b1f391d9559dd7fdbe0522e84e433f6b6d7314f"
+    },
+    {
+      "path": "unboundrun/training/precompute.py",
+      "bytes": 5863,
+      "sha256": "23ab1d06d54988763143429c1cad252b3f6efcc09c3bcf0e9fba6eb62123cfb5"
+    },
+    {
+      "path": "unboundrun/training/prepare_data.py",
+      "bytes": 902,
+      "sha256": "879e0b5073fac2926723b61be4e9762f91e54363112b4ce060396e53b8ae2093"
+    },
+    {
+      "path": "unboundrun/training/stage0.py",
+      "bytes": 158,
+      "sha256": "9142575caf7440f094b8a9634ba3d587b1496df688b5c40611fd9184f8846dec"
+    },
+    {
+      "path": "unboundrun/training/stage1.py",
+      "bytes": 154,
+      "sha256": "1fc3dcd057daa7ada8d8ed0f2893a8392bd9d0497713794c7839185b91e4e647"
+    },
+    {
+      "path": "unboundrun/training/stage2.py",
+      "bytes": 11724,
+      "sha256": "167148bd81c5244d303760d57abbcc64aa3c2a752b2932ee9d571f8c5835e8ab"
+    },
+    {
+      "path": "unboundrun/training/stage3.py",
+      "bytes": 13803,
+      "sha256": "c523474d5d3d00b33a920c5f89aa0587606ca455ab752e22da0c4290a0b622b8"
+    },
+    {
+      "path": "unboundrun/training/teacher.py",
+      "bytes": 11538,
+      "sha256": "fcdd4cdfb8b582e755ddd302d7c99c38cd759eac41d106c77767e08b65f90353"
+    },
+    {
+      "path": "unboundrun/training/verify_cache.py",
+      "bytes": 3734,
+      "sha256": "3c143eccf80039bf2a60f1131676dbcc494dc9ffc2d5702dc795e6ebe2f18430"
+    },
+    {
+      "path": "unboundrun/video.py",
+      "bytes": 2760,
+      "sha256": "3b29bbf1b4fcee3fc64a089d73905231914a2bed4df37f58f524fc7c2f9ed5e4"
     },
     {
       "path": "wancond/__init__.py",

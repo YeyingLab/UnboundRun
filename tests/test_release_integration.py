@@ -9,8 +9,8 @@ from unittest.mock import patch
 
 import numpy as np
 
-from freerun.geometry import rotation, validate_geometry
-from freerun.memory import prepare_session, close_session, push, model_step
+from unboundrun.geometry import rotation, validate_geometry
+from unboundrun.memory import prepare_session, close_session, push, model_step
 
 
 def geometry(marker=100):
@@ -25,20 +25,20 @@ class SessionTests(unittest.TestCase):
     def test_session_cleanup_invalidates_previous_graph_pointers(self):
         events = []
         memory = SimpleNamespace(detach=lambda: events.append('detach'))
-        engine = SimpleNamespace(_freerun_memory=memory, graph_cache={'a': object()},
+        engine = SimpleNamespace(_unboundrun_memory=memory, graph_cache={'a': object()},
             graph_banks={'b': object()}, graph_state=object(), close=lambda: events.append('close'))
         prepare_session(engine)
-        self.assertIsNone(engine._freerun_memory)
+        self.assertIsNone(engine._unboundrun_memory)
         self.assertEqual(engine.graph_cache, {})
         self.assertEqual(engine.graph_banks, {})
         self.assertIsNone(engine.graph_state)
-        engine._freerun_memory = memory
+        engine._unboundrun_memory = memory
         close_session(engine)
         self.assertEqual(events, ['detach', 'detach', 'close'])
 
     def test_geometry_is_set_on_the_model_worker_before_generation(self):
         memory = SimpleNamespace(last_metrics={'readable_latents': 12.5})
-        engine = SimpleNamespace(_freerun_memory=memory)
+        engine = SimpleNamespace(_unboundrun_memory=memory)
         seen = []
         def generate(value):
             seen.append((value, int(memory.current_geometry['depth'][0, 0, 0])))
@@ -134,7 +134,7 @@ class PipelineTests(unittest.IsolatedAsyncioTestCase):
             mem.last_metrics = dict(bank_latents=condition + 1, cpu_archive_bytes=condition * 100)
             return np.zeros((4, 2, 2, 3), np.uint8), 1., condition
         mem = SimpleNamespace()
-        engine = SimpleNamespace(_freerun_memory=mem,
+        engine = SimpleNamespace(_unboundrun_memory=mem,
             encode_step=lambda frames: (int(frames[0, 0, 0, 0]), 1.), model_step=run_model,
             decode_step=lambda x: (x, 1.))
         async def render(poses, size, with_geometry=False):
@@ -159,7 +159,7 @@ class PipelineTests(unittest.IsolatedAsyncioTestCase):
 class SoftwareGeometryTests(unittest.TestCase):
     def test_geometry_pass_preserves_rgb_and_camera_depth(self):
         try:
-            from freerun.egl import devices
+            from unboundrun.egl import devices
             if not any(d['software'] for d in devices()):
                 self.skipTest('Mesa software EGL unavailable')
         except (OSError, RuntimeError) as exc:
@@ -187,12 +187,12 @@ class SoftwareGeometryTests(unittest.TestCase):
 
     def test_process_render_matches_native_geometry_and_releases_worker(self):
         try:
-            from freerun.egl import devices
+            from unboundrun.egl import devices
             if not any(d['software'] for d in devices()):
                 self.skipTest('Mesa software EGL unavailable')
         except (OSError, RuntimeError) as exc:
             self.skipTest(str(exc))
-        from freerun.render_worker import RenderWorker
+        from unboundrun.render_worker import RenderWorker
         episode = {'prims': [[0, 350, 0, 0, 100, 100, 100, 0, 0, 0, 3, 0]],
                    'dyn': [], 'steps': 10}
         chunk = {'seed': 1, 'index': 0, 'style': 'mediterranean',

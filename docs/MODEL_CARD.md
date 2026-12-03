@@ -1,4 +1,4 @@
-# Freerun model interface
+# UnboundRun model interface
 
 ## Model
 

@@ -37,7 +37,7 @@ def main():
         ok = ok and all(found.values())
     if args.egl:
         try:
-            from freerun.egl import devices
+            from unboundrun.egl import devices
             result['egl_devices'] = devices()
             ok = ok and bool(result['egl_devices'])
         except (OSError, RuntimeError) as exc:

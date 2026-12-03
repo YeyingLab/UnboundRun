@@ -133,8 +133,8 @@
     },
     "standalone_imports": {
       "modules": [
-        "freerun.memory",
-        "freerun.geometry",
+        "unboundrun.memory",
+        "unboundrun.geometry",
         "parkour_demo.backend.engine",
         "parkour_demo.backend.server",
         "parkour_demo.backend.whitebox",
@@ -156,7 +156,7 @@
         "parkour_demo/frontend/index.html",
         "parkour_demo/frontend/app_gpu.js",
         "web_demo/frontend/vendor/three.module.js",
-        "freerun/memory.py"
+        "unboundrun/memory.py"
       ],
       "legacy_data_excluded": true
     },
@@ -247,9 +247,9 @@
         "isolated_build_dependencies": true,
         "sha256": "06187313710b630bc521732a865eb95f2a722bdcc1c0e490396a2dce17aad2dd",
         "updated_source_and_required_assets_match": [
-          "freerun/kv_cache.py",
-          "freerun/render_worker.py",
-          "freerun/memory.py",
+          "unboundrun/kv_cache.py",
+          "unboundrun/render_worker.py",
+          "unboundrun/memory.py",
           "parkour_demo/backend/whitebox.py",
           "parkour_demo/frontend/app_gpu.js",
           "pk/skeleton_mannequin.json"

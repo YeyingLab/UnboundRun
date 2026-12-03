@@ -14,7 +14,7 @@ python scripts/infer.py --whitebox examples/rooftop/whitebox.mp4 \
   --style examples/rooftop/style.png --geometry examples/rooftop/geometry.npz --check-inputs
 ```
 
-GPU kernel checks skip when CUDA is unavailable. Software EGL checks skip if no Mesa software device is installed. `python -m freerun.egl` lists devices without allocating CUDA model memory.
+GPU kernel checks skip when CUDA is unavailable. Software EGL checks skip if no Mesa software device is installed. `python -m unboundrun.egl` lists devices without allocating CUDA model memory.
 
 The tests exercise TAR loading and splits, training-stage handoffs, the first-frame conditioning contract, streaming reference attention, input transports, visibility selection, memory lifecycle and deterministic course compilation. They do not establish the speed or perceptual quality of a trained model.
 

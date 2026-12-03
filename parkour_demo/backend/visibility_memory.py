@@ -13,7 +13,7 @@ import time
 import numpy as np
 import torch
 
-from freerun.geometry import rotation
+from unboundrun.geometry import rotation
 
 
 def select_history(visible, index, local=4, slots=19, minimum=.05):

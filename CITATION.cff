@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite this Freerun software release and the associated paper when it becomes public."
+message: "Please cite this UnboundRun software release and the associated paper when it becomes public."
 type: software
-title: Freerun
+title: UnboundRun
 version: 0.1.0
 date-released: 2026-11-15
 authors:
-  - name: Freerun Contributors
+  - name: UnboundRun Contributors
 license: Apache-2.0

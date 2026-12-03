@@ -6,12 +6,16 @@
 #  4. parkour_materials.json: every material + per-role pools and colour palettes of the scene's style (read by ParkourCapture).
 import unreal as u, traceback, os, json, re, zlib, struct
 PROJ = u.SystemLibrary.get_project_directory().replace('\\', '/').rstrip('/')
-SCENE = os.getenv('FREERUN_SCENE', PROJ.split('/')[-2])
+SCENE = os.getenv('UNBOUNDRUN_SCENE', os.getenv('FREERUN_SCENE', PROJ.split('/')[-2]))
 HERE = os.path.dirname(os.path.abspath(__file__))
-CACHE = os.getenv('FREERUN_MATERIAL_CACHE', os.path.join(PROJ, 'Saved', 'FreerunMaterials'))
+CACHE = os.getenv('UNBOUNDRUN_MATERIAL_CACHE', os.getenv(
+    'FREERUN_MATERIAL_CACHE', os.path.join(PROJ, 'Saved', 'UnboundRunMaterials')
+))
 os.makedirs(CACHE, exist_ok=True)
 LOG = os.path.join(CACHE, 'make_parkour_material_v3_' + SCENE + '.txt')
-CC0 = os.getenv('FREERUN_TEXTURE_DIR', os.path.join(HERE, 'cc0', 'maps'))
+CC0 = os.getenv('UNBOUNDRUN_TEXTURE_DIR', os.getenv(
+    'FREERUN_TEXTURE_DIR', os.path.join(HERE, 'cc0', 'maps')
+))
 def log(m):
     with open(LOG, 'a', encoding='utf-8') as f: f.write(str(m) + '\n')
 ml = u.MaterialEditingLibrary

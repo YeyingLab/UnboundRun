@@ -27,7 +27,7 @@ struct FPkPose
 };
 
 UCLASS(Transient)
-class FREERUNCAPTURE_API UParkourAnim : public UAnimInstance
+class UNBOUNDRUNCAPTURE_API UParkourAnim : public UAnimInstance
 {
     GENERATED_BODY()
 public:
@@ -40,7 +40,7 @@ protected:
 
 // Ticks before the body's skeletal mesh so the state of a step is posed and captured in the same step.
 UCLASS()
-class FREERUNCAPTURE_API AParkourDriver : public AActor
+class UNBOUNDRUNCAPTURE_API AParkourDriver : public AActor
 {
     GENERATED_BODY()
 public:
@@ -57,7 +57,7 @@ struct FPkEpisode
 };
 
 UCLASS()
-class FREERUNCAPTURE_API AParkourCapture : public AActor
+class UNBOUNDRUNCAPTURE_API AParkourCapture : public AActor
 {
     GENERATED_BODY()
 public:

@@ -1,8 +1,8 @@
 # Data and geometry formats
 
-The loader accepts the paired TAR format used by GameCrafter-Parkour-v3 and the Freerun capture pipeline. Dataset and model storage are separate from the source repository.
+The loader accepts the paired TAR format used by GameCrafter-Parkour-v3 and the UnboundRun capture pipeline. Dataset and model storage are separate from the source repository.
 
-To download a compatible collection from Hugging Face, install `requirements/data.txt` and run `python scripts/download_data.py --repo-id OWNER/DATASET --out data/GameCrafter-Parkour-v3`. Choose the published repository explicitly; no full Freerun-Pairs download location is assumed by this source release. Use `--revision` to pin a dataset version and repeated `--include` globs to select files. Authenticated access uses the standard Hugging Face login or `HF_TOKEN` environment variable.
+To download a compatible collection from Hugging Face, install `requirements/data.txt` and run `python scripts/download_data.py --repo-id OWNER/DATASET --out data/GameCrafter-Parkour-v3`. Choose the published repository explicitly; no full UnboundRun-Pairs download location is assumed by this source release. Use `--revision` to pin a dataset version and repeated `--include` globs to select files. Authenticated access uses the standard Hugging Face login or `HF_TOKEN` environment variable.
 
 ```text
 DATASET_ROOT/
