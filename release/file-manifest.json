@@ -33,8 +33,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7754,
-      "sha256": "ee6664e14a49d795a00ae9c53214afead656680be55cdc43000175ff2c0792fd"
+      "bytes": 7763,
+      "sha256": "ed796bf15a1a6925f2e4bd91bc2f55a7e45a04bde4efb8a2478df36574dbceb7"
     },
     {
       "path": "assets/readme/teaser.gif",
@@ -213,8 +213,8 @@
     },
     {
       "path": "docs/MODEL_CARD.md",
-      "bytes": 2209,
-      "sha256": "f5095469cd7be499573917203cf0811ca61c827fdc910ebe641bbf408da05f3d"
+      "bytes": 2212,
+      "sha256": "201be17ae7aa8eb646f2150ab6ba75349259cfe0d607150c4ffd2a12c451c422"
     },
     {
       "path": "docs/RELEASE.md",

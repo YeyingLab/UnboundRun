@@ -8,7 +8,7 @@ The causal student uses two noise levels, 1000 and 250, with re-noising between 
 
 ## Checkpoints
 
-Use the final Stage 3 student and fixed text table from the [UnboundRun model repository](https://huggingface.co/dxy214/UnboundRun). The byte-identical shared VAE is available from the [official Wan repository](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/blob/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/Wan2.2_VAE.pth). Follow the [Quick start](../README.md#quick-start) for download and verification commands.
+Use the final Stage 3 student and fixed text table from the [UnboundRun model repository](https://huggingface.co/YeyingLab/UnboundRun). The byte-identical shared VAE is available from the [official Wan repository](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B/blob/921dbaf3f1674a56f47e83fb80a34bac8a8f203e/Wan2.2_VAE.pth). Follow the [Quick start](../README.md#quick-start) for download and verification commands.
 
 Upstream model licenses apply independently of the code license.
 

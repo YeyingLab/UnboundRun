@@ -5,7 +5,7 @@
 **Endless first-person parkour in many art styles.**
 
 [![Project Page](https://img.shields.io/badge/Project-Page-4b8bbe.svg)](https://yeyinglab.github.io/UnboundRun/)
-[![Model Weights](https://img.shields.io/badge/Hugging%20Face-Model%20Weights-ffcc4d.svg)](https://huggingface.co/dxy214/UnboundRun)
+[![Model Weights](https://img.shields.io/badge/Hugging%20Face-Model%20Weights-ffcc4d.svg)](https://huggingface.co/YeyingLab/UnboundRun)
 [![Training Data](https://img.shields.io/badge/Hugging%20Face-Training%20Data-ffcc4d.svg)](https://huggingface.co/datasets/teawhite/GameCrafter-Parkour-v3)
 [![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)](LICENSE)
 
@@ -63,7 +63,7 @@ For neural play, download the weights below, start `python scripts/serve.py`, an
 
 ```bash
 python -m pip install -r requirements/data.txt
-hf download dxy214/UnboundRun stage3/dit_step500.safetensors shared/text_table.pt \
+hf download YeyingLab/UnboundRun stage3/dit_step500.safetensors shared/text_table.pt \
   SHA256SUMS --local-dir models/parkour-release
 hf download Wan-AI/Wan2.2-TI2V-5B Wan2.2_VAE.pth \
   --revision 921dbaf3f1674a56f47e83fb80a34bac8a8f203e --local-dir models/parkour-release/shared
@@ -78,7 +78,7 @@ The rooftop example contains the whitebox video, its initial RGB style reference
 
 ## Model zoo
 
-Download the final two-step checkpoint and fixed text table from the [UnboundRun model repository](https://huggingface.co/dxy214/UnboundRun). The VAE comes from the official Wan repository.
+Download the final two-step checkpoint and fixed text table from the [UnboundRun model repository](https://huggingface.co/YeyingLab/UnboundRun). The VAE comes from the official Wan repository.
 
 | File | Role |
 |---|---|
