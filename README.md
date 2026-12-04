@@ -6,7 +6,7 @@
 
 [![Project Page](https://img.shields.io/badge/Project-Page-4b8bbe.svg)](https://yeyinglab.github.io/UnboundRun/)
 [![Model Weights](https://img.shields.io/badge/Hugging%20Face-Model%20Weights-ffcc4d.svg)](https://huggingface.co/YeyingLab/UnboundRun)
-[![Training Data](https://img.shields.io/badge/Hugging%20Face-Training%20Data-ffcc4d.svg)](https://huggingface.co/datasets/teawhite/GameCrafter-Parkour-v3)
+[![Training Data](https://img.shields.io/badge/Hugging%20Face-Training%20Data-ffcc4d.svg)](https://huggingface.co/datasets/YeyingLab/UnboundRun-data)
 [![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)](LICENSE)
 
 <img src="assets/readme/teaser.gif" width="640" alt="UnboundRun gameplay in different visual styles">
@@ -90,11 +90,11 @@ See the [model card](docs/MODEL_CARD.md) for sampling and training details.
 
 ## Data
 
-[GameCrafter-Parkour-v3](https://huggingface.co/datasets/teawhite/GameCrafter-Parkour-v3) is the five-hour training and validation subset used in the paper. It contains 60 runs across 10 rooftop scenes, with synchronized whitebox and Unreal RGB frames, semantic labels, and camera and motion metadata.
+[UnboundRun-data](https://huggingface.co/datasets/YeyingLab/UnboundRun-data) (formerly GameCrafter-Parkour-v3) is the five-hour training and validation subset used in the paper. It contains 60 runs across 10 rooftop scenes, with synchronized whitebox and Unreal RGB frames, semantic labels, and camera and motion metadata.
 
 ```bash
 python -m pip install -r requirements/data.txt
-python scripts/download_data.py --repo-id teawhite/GameCrafter-Parkour-v3 \
+python scripts/download_data.py --repo-id YeyingLab/UnboundRun-data \
   --out data/GameCrafter-Parkour-v3
 ```
 
