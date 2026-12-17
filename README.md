@@ -4,6 +4,7 @@
 
 **Endless first-person parkour in many art styles.**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.02942-b31b1b.svg)](https://arxiv.org/abs/2612.02942)
 [![Project Page](https://img.shields.io/badge/Project-Page-4b8bbe.svg)](https://yeyinglab.github.io/UnboundRun/)
 [![Model Weights](https://img.shields.io/badge/Hugging%20Face-Model%20Weights-ffcc4d.svg)](https://huggingface.co/YeyingLab/UnboundRun)
 [![Training Data](https://img.shields.io/badge/Hugging%20Face-Training%20Data-ffcc4d.svg)](https://huggingface.co/datasets/YeyingLab/UnboundRun-data)
